@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v2`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-11-28 18:44:10 UTC
-- Latest workflow run: [46177162290](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46177162290) · run #34, attempt 1 · failure · schedule
+- Last report build: 2026-11-29 00:05:44 UTC
+- Latest workflow run: [46204457360](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46204457360) · run #35, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-11-25 00:00 UTC
-- Latest account event: 2026-11-28 18:43:50 UTC
+- Latest account event: 2026-11-29 00:05:21 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -91,6 +91,7 @@ Portfolio entry remains blocked until MEXC history and ticker coverage pass.
 | 2026-11-26 20:09:16 UTC | 99.72424180 | 101.30686180 | -0.207% | 2 |
 | 2026-11-27 00:00:00 UTC | 101.30686180 | -48.56441380 | -147.938% | 3 |
 | 2026-11-28 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 3 |
+| 2026-11-29 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 1 |
 
 ## Open positions
 
@@ -110,9 +111,9 @@ This chart is a **visual-only counterfactual**, not an executed account. It reus
 
 At each rebalance, the quieter leg receives the larger share using inverse 30-completed-day realized volatility. The leverage overlay is the ratio of equal-exposure pair volatility to the inverse-volatility pair’s base estimated volatility. It increases modeled gross exposure only when the alternative has lower estimated volatility. Estimates use only data available at that rebalance.
 
-- Latest long / short allocation: **86.3% / 13.7%** of alternative gross notional.
-- Latest volatility-matching leverage multiplier: **2.875×**.
-- Estimated base volatility reduction before leverage: **+65.21%**.
+- Latest long / short allocation: **86.1% / 13.9%** of alternative gross notional.
+- Latest volatility-matching leverage multiplier: **2.757×**.
+- Estimated base volatility reduction before leverage: **+63.73%**.
 - Volatility observations used: **30**; status: `RISK_MATCHED_INVERSE_VOLATILITY`.
 
 ![Inverse-volatility alternative equity curve](alternative_path_equity_curve.svg)
