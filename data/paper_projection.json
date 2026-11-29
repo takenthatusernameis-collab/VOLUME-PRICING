@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-29T16:18:06.812000+00:00",
+  "last_run_utc": "2026-11-29T22:46:50.377000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v2",
     "cash": "-48.564413800",
@@ -520,13 +520,32 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1795969086812,
         "utc_date": "2026-11-29"
+      },
+      {
+        "daily_drawdown_pct": "-100",
+        "daily_peak_nav": "-48.564413800",
+        "daily_return_pct": "-100",
+        "daily_starting_nav": "-48.564413800",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "-48.564413800",
+        "emergency_stop_flattened": true,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": true,
+        "gross_exposure": null,
+        "long_notional_usdt": "0",
+        "nav": "-48.564413800",
+        "roi_pct": "-148.564413800",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1795992410377,
+        "utc_date": "2026-11-29"
       }
     ],
     "fees_paid": "0.069893800",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1795564800000,
     "last_processed_daily_bar_ms": null,
-    "last_snapshot_ms": 1795969086812,
+    "last_snapshot_ms": 1795992410377,
     "partial_realized_net_pnls": [],
     "pending_entry_signal": null,
     "positions": [],
@@ -538,9 +557,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "58b63d42e8ec0545fec7caa430d14571a695a5af98ed638bc72c410ed07e378b",
-    "commit_sha": "7ed43693dc14a68c7404a7df9dec42d7a2ec0014",
+    "batch_hash": "7924565ed21cbdb4a5ebbab428b28ee00dfc1f7c751cc87c0d1f9fb3ef67914a",
+    "commit_sha": "29b01d5cf5a8248a380ee511f67a3e319fb5f0c2",
     "created": true,
-    "path": "events/2026/11/risk-1795969086812.json"
+    "path": "events/2026/11/risk-1795992410377.json"
   }
 }
