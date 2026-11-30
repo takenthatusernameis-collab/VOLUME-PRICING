@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v2`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-11-30 03:48:32 UTC
-- Latest workflow run: [46349021858](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46349021858) · run #39, attempt 1 · failure · schedule
+- Last report build: 2026-11-30 14:38:17 UTC
+- Latest workflow run: [46440524050](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46440524050) · run #40, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-11-25 00:00 UTC
-- Latest account event: 2026-11-30 03:48:04 UTC
+- Latest account event: 2026-11-30 14:37:50 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -19,9 +19,9 @@
 
 - Coverage state: **BOOTSTRAPPING**
 - Active USDT-settled cross-margin perpetuals: 1086
-- Strategy-eligible crypto/unclassified contracts: 611
+- Strategy-eligible crypto/unclassified contracts: 609
 - Excluded tokenized-stock suffix contracts (overlaps category counts): 444
-- Excluded non-crypto categories: {'commodity': 13, 'equity': 142, 'fx': 6}
+- Excluded non-crypto categories: {'commodity': 14, 'equity': 145, 'fx': 6}
 - MEXC tickers received: 2
 - Missing tickers: 0
 - History bootstrap remaining: 0
@@ -92,7 +92,7 @@ Portfolio entry remains blocked until MEXC history and ticker coverage pass.
 | 2026-11-27 00:00:00 UTC | 101.30686180 | -48.56441380 | -147.938% | 3 |
 | 2026-11-28 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 3 |
 | 2026-11-29 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 4 |
-| 2026-11-30 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 1 |
+| 2026-11-30 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 2 |
 
 ## Open positions
 
