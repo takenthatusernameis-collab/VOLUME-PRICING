@@ -13,7 +13,7 @@
   "execution_short_top": [],
   "extreme_rankings_recalculated": false,
   "funding_events": [],
-  "generated_at_ms": 1796010509618,
+  "generated_at_ms": 1796049494356,
   "history_coverage_pass": false,
   "latest_completed_daily_bar_ms": 1795564800000,
   "market_cap_coverage_pass": false,
@@ -475,10 +475,10 @@
   "state_write_mode": "UNPROTECTED_SINGLE_WRITER_APPEND_ONLY",
   "strategy_universe_summary": {
     "all_usdt_perpetuals": 1086,
-    "eligible_crypto_and_unclassified": 611,
+    "eligible_crypto_and_unclassified": 609,
     "excluded_by_category": {
-      "commodity": 13,
-      "equity": 142,
+      "commodity": 14,
+      "equity": 145,
       "fx": 6
     },
     "excluded_stock_suffix_contracts": 444
