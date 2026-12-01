@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v2`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-11-30 14:38:17 UTC
-- Latest workflow run: [46440524050](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46440524050) · run #40, attempt 1 · failure · schedule
+- Last report build: 2026-12-01 05:03:49 UTC
+- Latest workflow run: [46579822789](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46579822789) · run #41, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-11-25 00:00 UTC
-- Latest account event: 2026-11-30 14:37:50 UTC
+- Latest account event: 2026-12-01 05:03:27 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -93,6 +93,7 @@ Portfolio entry remains blocked until MEXC history and ticker coverage pass.
 | 2026-11-28 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 3 |
 | 2026-11-29 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 4 |
 | 2026-11-30 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 2 |
+| 2026-12-01 00:00:00 UTC | -48.56441380 | -48.56441380 | +0.000% | 1 |
 
 ## Open positions
 
