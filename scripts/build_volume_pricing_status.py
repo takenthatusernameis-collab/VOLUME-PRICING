@@ -16,8 +16,8 @@ sys.path.insert(0, str(ENGINE_ROOT / "src"))
 from high_vs_low.market_data_store import MarketDataStore
 import high_vs_low.paper_status as status
 
-status.ACCOUNT_ID = "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v2"
-status.STRATEGY_ID = "volume-to-market-cap-first-positive-negative-coinpaprika-v2"
+status.ACCOUNT_ID = "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3"
+status.STRATEGY_ID = "volume-to-market-cap-first-positive-negative-coinpaprika-v3"
 status.INITIAL_CAPITAL = Decimal("100")
 
 market_data = Path(os.environ.get("MARKET_DATA_DIR", "../market-data"))
@@ -57,7 +57,7 @@ markdown = (
     .replace("High-Low Equal-Notional Strategy", "Volume Pricing Equal-Notional Strategy")
     .replace(
         "The v3 $50 USDT generation and its preliminary snapshots are archived and excluded from this account’s NAV, returns, equity curves and metrics. The immutable event ledger remains intact.",
-        "The initial provider-validation attempt is isolated from this CoinPaprika-only v2 account. The current immutable paper ledger is on the state-coinpaprika-v2 branch."
+        "The initial provider-validation attempt is isolated from this CoinPaprika-only v2 account. The current immutable paper ledger is on the state-coinpaprika-v3 branch."
     )
     .replace(
         "This is the compact live status page. The former detailed v3 report is retained under `archive/2026-11-18/` for audit purposes only.",
