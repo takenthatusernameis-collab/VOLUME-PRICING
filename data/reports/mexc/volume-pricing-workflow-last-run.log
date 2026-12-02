@@ -1,7 +1,23 @@
-[mexc-history] resolved batch size=100 for 1091 active cross-margin perpetuals (0 configuration means full universe)
-[mexc-history] selected 100 stale instruments from 1091 active contracts for daily bar 1796083200000
-[mexc-history] checkpoint 25/100; new histories bootstrapped=0; bootstrap histories remaining=2; API failures=0
-[mexc-history] checkpoint 50/100; new histories bootstrapped=0; bootstrap histories remaining=2; API failures=0
-[mexc-history] checkpoint 75/100; new histories bootstrapped=0; bootstrap histories remaining=2; API failures=0
-[mexc-history] checkpoint 100/100; new histories bootstrapped=2; bootstrap histories remaining=0; API failures=0
-[mexc-history] batch finished: checked=100/100; new histories bootstrapped=2; bootstrap histories remaining=0; API failures=0
+{
+  "credentials_used": false,
+  "initial_capital_usdt": "100",
+  "mode": "STATE_PERSISTENCE_PROBE",
+  "orders_submitted": 0,
+  "paper_account_initialized": false,
+  "paper_decision_status": "PUBLISH_READBACK_VERIFIED_AWAITING_FRESH_CHECKOUT",
+  "paper_simulation_enabled": false,
+  "paper_state_write_requested": true,
+  "private_endpoints_used": false,
+  "provider": "mexc",
+  "run_utc": "2026-12-02T19:14:10.991886+00:00",
+  "state_recovery_probe": {
+    "batch_hash": "bfb0afebed0284bc62c81f95a34a29eb192c5226c30f536b0de123bf1dd1b990",
+    "commit_sha": "cb4a1fc67a90b1524a22fe1b52598f9b3573b3e3",
+    "created": true,
+    "fresh_checkout_recovery_required": true,
+    "path": "events/2026/12/state-probe-1796238804982.json",
+    "remote_readback_verified": true
+  },
+  "state_write_mode": "UNPROTECTED_SINGLE_WRITER_APPEND_ONLY",
+  "wallet_used": false
+}
