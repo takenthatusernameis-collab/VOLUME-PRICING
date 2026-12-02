@@ -403,3 +403,114 @@ def test_daily_ranking_runs_once_per_completed_bar_after_snapshot_is_persisted(t
         original_due, {}, 456, tmp_path
     ) is True
     assert calls == [456]
+
+def test_history_scope_prefers_verified_strategy_candidates():
+    rows = [
+        instrument(1, "AAA_USDT", "AAA"),
+        instrument(2, "BBB_USDT", "BBB"),
+        instrument(3, "CCC_USDT", "CCC"),
+        instrument(4, "WMTSTOCK_USDT", "WMTSTOCK"),
+        instrument(5, "GOLD_USDT", "GOLD"),
+    ]
+    rows[3]["category"] = "crypto"
+    rows[4]["category"] = "commodity"
+    manifest = {
+        "1": {"all_time_history_verified": True},
+        "2": {"all_time_history_verified": True},
+        "3": {"all_time_history_verified": False},
+        "4": {"all_time_history_verified": True},
+        "5": {"all_time_history_verified": True},
+    }
+
+    scope = strategy._volume_pricing_history_scope(rows, manifest)
+
+    assert [row["instrument_id"] for row in scope] == [1, 2]
+
+
+def test_history_scope_falls_back_to_strategy_universe_until_two_candidates_are_verified():
+    rows = [
+        instrument(1, "AAA_USDT", "AAA"),
+        instrument(2, "BBB_USDT", "BBB"),
+        instrument(3, "CCC_USDT", "CCC"),
+        instrument(4, "WMTSTOCK_USDT", "WMTSTOCK"),
+        instrument(5, "GOLD_USDT", "GOLD"),
+    ]
+    rows[3]["category"] = "crypto"
+    rows[4]["category"] = "commodity"
+    manifest = {
+        "1": {"all_time_history_verified": True},
+        "2": {"all_time_history_verified": False},
+        "3": {"all_time_history_verified": False},
+        "4": {"all_time_history_verified": True},
+        "5": {"all_time_history_verified": True},
+    }
+
+    scope = strategy._volume_pricing_history_scope(rows, manifest)
+
+    assert [row["instrument_id"] for row in scope] == [1, 2, 3]
+
+
+def test_universe_history_gate_ignores_contracts_the_ranker_will_exclude(
+    monkeypatch, tmp_path
+):
+    stamp = 1_799_913_600_000
+    monkeypatch.setenv("MARKET_DATA_DIR", str(tmp_path))
+    manifest_path = tmp_path / "data" / "manifest.json"
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    records = {
+        str(iid): {
+            "bootstrap_complete": True,
+            "all_time_history_verified": iid in {1, 2},
+            "last_checked_daily_bar_ms": stamp if iid in {1, 2} else 0,
+            "last_bootstrap_error": None,
+            "history_status": "AVAILABLE" if iid in {1, 2} else "INSUFFICIENT_HISTORY",
+        }
+        for iid in (1, 2, 3)
+    }
+    manifest_path.write_text(json.dumps({"instruments": records}), encoding="utf-8")
+    rows = [
+        instrument(1, "AAA_USDT", "AAA"),
+        instrument(2, "BBB_USDT", "BBB"),
+        instrument(3, "CCC_USDT", "CCC"),
+    ]
+    histories = {
+        1: [{"timestamp_ms": stamp, "close": "1"}],
+        2: [{"timestamp_ms": stamp, "close": "1"}],
+    }
+    tickers = {
+        1: ticker("10", "0.01", stamp),
+        2: ticker("10", "-0.01", stamp - 60_000),
+    }
+
+    assert strategy._universe_history_ready(rows, histories, tickers, stamp)
+
+
+def test_universe_history_gate_stays_closed_with_fewer_than_two_verified_candidates(
+    monkeypatch, tmp_path
+):
+    stamp = 1_799_913_600_000
+    monkeypatch.setenv("MARKET_DATA_DIR", str(tmp_path))
+    manifest_path = tmp_path / "data" / "manifest.json"
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    records = {
+        "1": {
+            "bootstrap_complete": True,
+            "all_time_history_verified": True,
+            "last_checked_daily_bar_ms": stamp,
+            "last_bootstrap_error": None,
+            "history_status": "AVAILABLE",
+        },
+        "2": {
+            "bootstrap_complete": True,
+            "all_time_history_verified": False,
+            "last_checked_daily_bar_ms": stamp,
+            "last_bootstrap_error": None,
+            "history_status": "INSUFFICIENT_HISTORY",
+        },
+    }
+    manifest_path.write_text(json.dumps({"instruments": records}), encoding="utf-8")
+    rows = [instrument(1, "AAA_USDT", "AAA"), instrument(2, "BBB_USDT", "BBB")]
+    histories = {1: [{"timestamp_ms": stamp, "close": "1"}]}
+    tickers = {1: ticker("10", "0.01", stamp), 2: ticker("10", "-0.01", stamp)}
+
+    assert not strategy._universe_history_ready(rows, histories, tickers, stamp)
