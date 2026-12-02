@@ -623,13 +623,53 @@ def _volume_pricing_daily_refresh_due(
     return bool(original_due(manifest, latest_bar_ms))
 
 
+def _eligible_strategy_instruments(
+    instruments: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Return only USDT-settled crypto/unclassified contracts in the strategy scope."""
+    return [
+        row for row in instruments
+        if bool(row.get("usdt_account_eligible"))
+        and str(row.get("quote_asset", "")).upper() == "USDT"
+        and str(row.get("settlement_asset", "")).upper() == "USDT"
+        and str(row.get("category", "unknown")).lower() in {"crypto", "unclassified"}
+        and not str(row.get("base_asset", "")).strip().upper().endswith("STOCK")
+    ]
+
+
+def _volume_pricing_history_scope(
+    instruments: list[dict[str, Any]],
+    manifest_rows: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Refresh and gate only history-verified candidates used by this strategy.
+
+    Contracts without continuous all-time history are not ranking candidates in
+    the existing signal implementation. They remain visible in full-universe
+    diagnostics and can become eligible after a future verified refresh.
+    """
+    eligible = _eligible_strategy_instruments(instruments)
+    verified = [
+        row for row in eligible
+        if bool(
+            manifest_rows.get(str(row["instrument_id"]), {}).get(
+                "all_time_history_verified"
+            )
+        )
+    ]
+    return verified if len(verified) >= 2 else eligible
+
+
 def _universe_history_ready(
     eligible: list[dict[str, Any]],
     histories: dict[int, list[dict[str, Any]]],
     tickers: dict[int, dict[str, Any]],
     as_of_timestamp_ms: int,
 ) -> bool:
-    """Avoid expensive provider lookups until the complete MEXC universe is ready."""
+    """Require complete current bars for every history-verified strategy candidate.
+
+    New, sparse and gap-contaminated contracts are excluded by the ranker already;
+    they must not prevent the independently verified candidate set from learning.
+    """
     market_data = Path(os.environ.get("MARKET_DATA_DIR", "../market-data"))
     manifest_path = market_data / "data" / "manifest.json"
     try:
@@ -637,16 +677,27 @@ def _universe_history_ready(
     except (OSError, ValueError, json.JSONDecodeError):
         return False
     records = manifest.get("instruments", {})
+    candidates = [
+        row for row in _eligible_strategy_instruments(eligible)
+        if bool(
+            records.get(str(row["instrument_id"]), {}).get(
+                "all_time_history_verified"
+            )
+        )
+    ]
+    if len(candidates) < 2:
+        return False
     ticker_stamps = [
-        int(row.get("timestamp_ms", 0))
-        for row in tickers.values()
-        if int(row.get("timestamp_ms", 0)) > 0
+        int(tickers[int(row["instrument_id"])].get("timestamp_ms", 0))
+        for row in candidates
+        if int(row["instrument_id"]) in tickers
+        and int(tickers[int(row["instrument_id"])].get("timestamp_ms", 0)) > 0
     ]
     newest_ticker_ms = max(ticker_stamps, default=0)
     if newest_ticker_ms <= 0:
         return False
 
-    for instrument in eligible:
+    for instrument in candidates:
         iid = int(instrument["instrument_id"])
         record = records.get(str(iid), {})
         if not record or not record.get("bootstrap_complete"):
@@ -661,13 +712,12 @@ def _universe_history_ready(
         ticker_stamp = int(ticker.get("timestamp_ms", 0))
         if ticker_stamp <= 0 or newest_ticker_ms - ticker_stamp > MAX_TICKER_SPREAD_MS:
             return False
-        if record.get("history_status") == "AVAILABLE":
-            daily_rows = histories.get(iid, [])
-            if not any(
-                int(row.get("timestamp_ms", 0)) == as_of_timestamp_ms
-                for row in daily_rows
-            ):
-                return False
+        daily_rows = histories.get(iid, [])
+        if not any(
+            int(row.get("timestamp_ms", 0)) == as_of_timestamp_ms
+            for row in daily_rows
+        ):
+            return False
     return True
 
 
@@ -997,6 +1047,10 @@ def main() -> int:
             )
 
     engine.GitHubStatePublisher = VolumePricingStatePublisher
+    # The signal ranks only crypto/unclassified USDT contracts with continuous
+    # all-time history. Gate and refresh that candidate universe, not unrelated
+    # commodity/equity/FX products or contracts the ranker must exclude anyway.
+    engine._history_coverage_scope = _volume_pricing_history_scope
 
     global _BOOTSTRAP_STATUS, _STRATEGY_UNIVERSE_SUMMARY, _MARKET_CAP_SOURCE_SUMMARY
     _BOOTSTRAP_STATUS = {}
