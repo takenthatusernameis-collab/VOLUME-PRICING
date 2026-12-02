@@ -763,9 +763,31 @@ def rank_volume_pricing_universe(
             if key not in {"crypto", "unclassified"}
         },
     }
+    market_data = Path(os.environ.get("MARKET_DATA_DIR", "../market-data"))
+    manifest_path = market_data / "data" / "manifest.json"
+    try:
+        manifest_payload = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest_rows = manifest_payload.get("instruments", {})
+        if not isinstance(manifest_rows, dict):
+            manifest_rows = {}
+    except (OSError, ValueError, json.JSONDecodeError):
+        manifest_rows = {}
+    verified_candidates = _volume_pricing_history_scope(eligible, manifest_rows)
+    ranking_eligible = verified_candidates if len(verified_candidates) >= 2 else eligible
+    _STRATEGY_UNIVERSE_SUMMARY["history_verified_candidate_count"] = len(
+        verified_candidates
+    )
+    _STRATEGY_UNIVERSE_SUMMARY["ranking_candidate_scope_count"] = len(
+        ranking_eligible
+    )
+    _STRATEGY_UNIVERSE_SUMMARY["market_cap_lookup_scope"] = (
+        "CONTINUOUSLY_VERIFIED_STRATEGY_CANDIDATES"
+        if len(verified_candidates) >= 2
+        else "DEFERRED_UNTIL_AT_LEAST_TWO_VERIFIED_CANDIDATES"
+    )
     symbols = {
         str(row.get("base_asset", "")).strip().upper()
-        for row in eligible if str(row.get("base_asset", "")).strip()
+        for row in ranking_eligible if str(row.get("base_asset", "")).strip()
     }
     now_ms = int(datetime.now(UTC).timestamp() * 1000)
     if (
@@ -774,7 +796,7 @@ def rank_volume_pricing_universe(
             or int(_BOOTSTRAP_STATUS.get("api_failure_count", 1)) > 0
             or not bool(_BOOTSTRAP_STATUS.get("daily_refresh_complete", False))
         ))
-        or not _universe_history_ready(eligible, histories, tickers, as_of_timestamp_ms)
+        or not _universe_history_ready(ranking_eligible, histories, tickers, as_of_timestamp_ms)
     ):
         _PENDING_DECISION_SNAPSHOT = None
         return MEXCRankings(
@@ -809,7 +831,7 @@ def rank_volume_pricing_universe(
 
     ranked: list[tuple[Decimal, str, dict[str, Any], Decimal, Decimal]] = []
     excluded: list[str] = []
-    for instrument in eligible:
+    for instrument in ranking_eligible:
         iid = int(instrument["instrument_id"])
         symbol = str(instrument.get("symbol", iid))
         base = str(instrument.get("base_asset", "")).strip().upper()
