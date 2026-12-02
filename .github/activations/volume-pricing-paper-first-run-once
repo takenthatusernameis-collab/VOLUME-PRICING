@@ -42,3 +42,4 @@ Use the persisted daily decision watermark for snapshot-only retries and preserv
 Refresh snapshot-only retry diagnostics and status from the frozen daily ranking.
 
 Publish the execution-blocked pending-entry details and UTC daily-bar watermark in the status page.
+V3 SAFETY-GENERATION ACTIVATION (2026-12-02): start only the isolated 100 USDT paper account on state-coinpaprika-v3. The v2 state chain remains immutable and is excluded from v3 NAV, returns, and equity curves. The shared MEXC paper engine now applies a 95%-of-initial-margin adverse-P&L cap, an explicit conservative liquidation trigger, and a separately recorded liquidation-shortfall diagnostic. No live orders, private exchange endpoints, wallet access, or credentials are used.
