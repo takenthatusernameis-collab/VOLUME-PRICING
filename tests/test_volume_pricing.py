@@ -514,3 +514,56 @@ def test_universe_history_gate_stays_closed_with_fewer_than_two_verified_candida
     tickers = {1: ticker("10", "0.01", stamp), 2: ticker("10", "-0.01", stamp)}
 
     assert not strategy._universe_history_ready(rows, histories, tickers, stamp)
+
+def test_market_cap_lookups_are_limited_to_verified_candidate_scope(
+    monkeypatch, tmp_path
+):
+    stamp = 1_799_913_600_000
+    monkeypatch.setenv("MARKET_DATA_DIR", str(tmp_path))
+    manifest_path = tmp_path / "data" / "manifest.json"
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    manifest_path.write_text(
+        json.dumps({
+            "instruments": {
+                "1": {"all_time_history_verified": True},
+                "2": {"all_time_history_verified": True},
+                "3": {"all_time_history_verified": False},
+            }
+        }),
+        encoding="utf-8",
+    )
+    rows = [
+        instrument(1, "AAA_USDT", "AAA"),
+        instrument(2, "BBB_USDT", "BBB"),
+        instrument(3, "CCC_USDT", "CCC"),
+    ]
+    histories = {
+        iid: [{"timestamp_ms": stamp, "close": "1"}]
+        for iid in (1, 2, 3)
+    }
+    tickers = {
+        1: ticker("30", "0.02", stamp),
+        2: ticker("20", "-0.01", stamp),
+        3: ticker("40", "0.03", stamp),
+    }
+    requested = {}
+    market_caps = caps(AAA="100", BBB="100")
+
+    def lookup(required, now):
+        requested["symbols"] = set(required)
+        return market_caps, {
+            "coverage": {"resolved_symbols": 2, "required_symbols": 2}
+        }
+
+    monkeypatch.setattr(strategy, "_universe_history_ready", lambda *args: True)
+    monkeypatch.setattr(strategy, "_load_market_cap_records", lookup)
+
+    result = strategy.rank_volume_pricing_universe(
+        rows, histories, tickers, Decimal("100"), as_of_timestamp_ms=stamp
+    )
+
+    assert requested["symbols"] == {"AAA", "BBB"}
+    assert strategy._STRATEGY_UNIVERSE_SUMMARY["eligible_crypto_and_unclassified"] == 3
+    assert strategy._STRATEGY_UNIVERSE_SUMMARY["history_verified_candidate_count"] == 2
+    assert strategy._STRATEGY_UNIVERSE_SUMMARY["ranking_candidate_scope_count"] == 2
+    assert set(result.instruments_by_key) == {"mexc:1", "mexc:2"}
