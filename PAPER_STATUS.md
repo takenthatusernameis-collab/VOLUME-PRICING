@@ -1,4 +1,4 @@
-# PAPER STATUS — VOLUME PRICING $100 USDT
+# BOOTSTRAPPING PAPER STATUS — VOLUME PRICING $100 USDT
 
 **BOOTSTRAPPING · PAPER ONLY · NO LIVE ORDERS**
 
@@ -7,27 +7,27 @@
 - Account: `mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3`
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
-- Account state: **READY — WAITING FOR FIRST FINANCIAL PAPER EVENT**
-- Last report build: 2026-12-02 19:14:13 UTC
-- Latest workflow run: [46948898879](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46948898879) · run #44, attempt 1 · success · push
-- Latest processed daily candle: —
-- Latest account event: —
+- Account state: **INITIALIZED — FORWARD PAPER**
+- Last report build: 2026-12-02 19:24:30 UTC
+- Latest workflow run: [46950779067](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46950779067) · run #45, attempt 1 · failure · push
+- Latest processed daily candle: 2026-12-01 00:00 UTC
+- Latest account event: 2026-12-02 19:23:59 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **BOOTSTRAPPING**
-- Active USDT-settled cross-margin perpetuals: —
-- Strategy-eligible crypto/unclassified contracts: —
-- Excluded tokenized-stock suffix contracts (overlaps category counts): —
-- Excluded non-crypto categories: {}
-- MEXC tickers received: —
-- Missing tickers: —
-- History bootstrap remaining: —
-- API failures: —
-- Latest completed daily candle (UTC ms): —
-- Portfolio decision: `PUBLISH_READBACK_VERIFIED_AWAITING_FRESH_CHECKOUT`
+- Active USDT-settled cross-margin perpetuals: 1091
+- Strategy-eligible crypto/unclassified contracts: 609
+- Excluded tokenized-stock suffix contracts (overlaps category counts): 449
+- Excluded non-crypto categories: {'commodity': 14, 'equity': 150, 'fx': 6}
+- MEXC tickers received: 1091
+- Missing tickers: 0
+- History bootstrap remaining: 0
+- API failures: 0
+- Latest completed daily candle (UTC ms): 1796083200000
+- Portfolio decision: `BLOCKED_INCOMPLETE_MARKET_DATA`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 514/611
 - Market-cap API calls: CoinPaprika 13/642; CoinGecko 8/8
@@ -60,8 +60,8 @@ Portfolio entry remains blocked until MEXC history and ticker coverage pass.
 | Gross exposure | 0.000× NAV |
 | Net exposure | 0.000× NAV |
 | Current drawdown from risk-window peak | +0.000% |
-| Lifetime / cross-session maximum drawdown | Unavailable — no account observations yet |
-| Worst risk-session maximum drawdown | Unavailable — no account observations yet |
+| Lifetime / cross-session maximum drawdown | +0.000% |
+| Worst risk-session maximum drawdown | +0.000% |
 | Sharpe ratio | Unavailable — sample gate not met |
 | Sortino ratio | Unavailable — sample gate not met |
 | Annualized daily volatility | Unavailable — sample gate not met |
@@ -70,7 +70,7 @@ Portfolio entry remains blocked until MEXC history and ticker coverage pass.
 
 | Session start (UTC) | Starting NAV | Latest NAV | Max drawdown | Marks |
 |---|---:|---:|---:|---:|
-| No risk sessions observed | — | — | — | 0 |
+| 2026-12-02 00:00:00 UTC | 100.00000000 | 100.00000000 | +0.000% | 1 |
 
 ## Open positions
 
@@ -101,7 +101,7 @@ At each rebalance, the quieter leg receives the larger share using inverse 30-co
 
 ## Next workflow action
 
-The next eligible cycle can process the latest genuine completed UTC daily candle; the new account has no consumed-candle watermark.
+The next daily decision requires a newer completed UTC candle and a passing data-coverage gate.
 
 The daily-candle watermark is not advanced by this report. Only the paper workflow can consume a completed candle after full-history and execution gates pass. A blocked or incomplete run remains visible.
 
