@@ -1,6 +1,12 @@
-# BOOTSTRAPPING PAPER STATUS — VOLUME PRICING $100 USDT
+# Generation transition — 2026-12-02
 
-**BOOTSTRAPPING · PAPER ONLY · NO LIVE ORDERS**
+**Active v3 paper account: NOT INITIALIZED.** The new account ID is `mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3`; its isolated state branch is `state-coinpaprika-v3`. That branch currently contains the preserved v2 event chain but no v3 financial events. The first v3 cycle must publish and verify a recovery probe; a later fresh-checkout cycle can then initialize its separate 100 USDT account.
+
+The negative-NAV v2 account below is historical and archived, not the current v3 account. Its event chain and exact report/journal snapshots are retained in `archive/2026-12-02/v2/`. The v2 loss history is not reset, pooled into v3, or used in v3 performance metrics.
+
+# ARCHIVED VOLUME PRICING V2 PAPER STATUS — $100 USDT
+
+**ARCHIVED V2 · PAPER ONLY · NO LIVE ORDERS**
 
 **Correct workflow:** [Open active workflow](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/workflows/volume-pricing-paper-cycle.yml)
 
