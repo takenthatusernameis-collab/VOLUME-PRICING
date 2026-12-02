@@ -57,11 +57,11 @@ markdown = (
     .replace("High-Low Equal-Notional Strategy", "Volume Pricing Equal-Notional Strategy")
     .replace(
         "The v3 $50 USDT generation and its preliminary snapshots are archived and excluded from this account’s NAV, returns, equity curves and metrics. The immutable event ledger remains intact.",
-        "The initial provider-validation attempt is isolated from this CoinPaprika-only v2 account. The current immutable paper ledger is on the state-coinpaprika-v3 branch."
+        "The prior v2 account is retained unchanged on the state-coinpaprika-v2 branch, including its negative-NAV loss event and emergency-stop history. This v3 account is a separate 100 USDT paper generation using the isolated-margin loss cap; v2 performance is excluded from v3 NAV, returns, and equity curves. The current immutable v3 paper ledger is on the state-coinpaprika-v3 branch."
     )
     .replace(
         "This is the compact live status page. The former detailed v3 report is retained under `archive/2026-11-18/` for audit purposes only.",
-        "This is the current live status page for the CoinPaprika-only v2 paper simulation."
+        "This is the current live status page for the isolated CoinPaprika-only v3 paper simulation."
     )
 )
 if "READY — WAITING FOR FIRST FINANCIAL PAPER EVENT" in markdown:
