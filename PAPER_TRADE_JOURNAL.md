@@ -5,12 +5,13 @@
 - Account: `mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3`
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-02 19:24:30 UTC
-- Latest workflow: [46950779067](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46950779067)
-- Recorded primary events: **0**
+- Generated: 2026-12-02 19:40:04 UTC
+- Latest workflow: [46953824511](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/46953824511)
+- Recorded primary events: **2**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
-| No primary fills or funding events recorded yet | — | — | — | — | — | — | — | — | — |
+| 2026-12-02 19:39:37 UTC | EVAA_USDT | long | OPENED | 5.6 | 17.5782 | 0.00000 | — | — | `daily_portfolio_decision-daily-1796083200000` |
+| 2026-12-02 19:39:37 UTC | BLESS_USDT | short | OPENED | 6510 | 0.015316 | 0.0199414320 | — | — | `daily_portfolio_decision-daily-1796083200000` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
