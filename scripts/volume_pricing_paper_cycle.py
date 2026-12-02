@@ -24,8 +24,8 @@ sys.path.insert(0, str(ENGINE_ROOT / "src"))
 
 from high_vs_low.mexc_paper import Candidate, MEXCRankings
 
-ACCOUNT_ID = "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v2"
-STRATEGY_ID = "volume-to-market-cap-first-positive-negative-coinpaprika-v2"
+ACCOUNT_ID = "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3"
+STRATEGY_ID = "volume-to-market-cap-first-positive-negative-coinpaprika-v3"
 INITIAL_CAPITAL = Decimal("100")
 MAX_EXECUTION_SHORTFALL_BPS = Decimal("25")
 MAX_SOURCE_AGE_MS = 6 * 60 * 60 * 1000
@@ -983,7 +983,7 @@ def main() -> int:
             super().__init__(
                 repository_full_name,
                 token,
-                branch="state-coinpaprika-v2",
+                branch="state-coinpaprika-v3",
                 **kwargs,
             )
 
