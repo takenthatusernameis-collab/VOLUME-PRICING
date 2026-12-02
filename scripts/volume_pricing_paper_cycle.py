@@ -972,7 +972,7 @@ def main() -> int:
 
     engine.MEXCPublicClient.candles = recent_daily_candles
 
-    # Keep the CoinPaprika-only v2 paper account isolated from the initial
+    # Keep the CoinPaprika-only v3 paper account isolated from the initial
     # provider experiment and its immutable event chain.
     original_state_publisher = engine.GitHubStatePublisher
     from high_vs_low.github_state import GitHubStateError
