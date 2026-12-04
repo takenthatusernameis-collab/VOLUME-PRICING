@@ -1,9 +1,12 @@
 {
-  "last_run_utc": "2026-12-03T19:58:04.650000+00:00",
+  "last_run_utc": "2026-12-04T10:09:41.332000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
-    "cash": "99.9800585680",
-    "closed_trade_net_pnls": [],
+    "cash": "69.4152471160",
+    "closed_trade_net_pnls": [
+      "-46.7580120",
+      "16.1732591160"
+    ],
     "confirmed_funding": "0",
     "currency": "USDT",
     "daily_equity": [
@@ -13,19 +16,19 @@
       }
     ],
     "daily_risk": {
-      "calendar_day_starting_nav": "101.2643485680",
+      "calendar_day_starting_nav": "87.0038085680",
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "101.2643485680",
-      "peak_timestamp_ms": 1796256000000,
-      "starting_nav": "101.2643485680",
+      "peak_nav": "87.0038085680",
+      "peak_timestamp_ms": 1796342400000,
+      "starting_nav": "87.0038085680",
       "starting_reference": "previous_utc_day_last_snapshot",
-      "starting_timestamp_ms": 1796256000000,
+      "starting_timestamp_ms": 1796342400000,
       "stop_reason": null,
       "stop_triggered": false,
       "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-03"
+      "utc_date": "2026-12-04"
     },
     "equity_curve": [
       {
@@ -122,94 +125,38 @@
         "short_notional_usdt": "80.717490",
         "timestamp_ms": 1796327884650,
         "utc_date": "2026-12-03"
-      }
-    ],
-    "fees_paid": "0.0199414320",
-    "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1796169600000,
-    "last_processed_daily_bar_ms": 1796083200000,
-    "last_snapshot_ms": 1796327884650,
-    "liquidation_shortfall_usdt": "0",
-    "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
-    "partial_realized_net_pnls": [],
-    "pending_entry_signal": {
-      "attempt_count": 0,
-      "daily_bar_timestamp_ms": 1796169600000,
-      "executable_longs": [
-        {
-          "candidate_key": "mexc:244",
-          "cycle_age": null,
-          "decision_timestamp_ms": 1796169600000,
-          "direction": "long",
-          "distance_pct": "0.1650693337037174",
-          "extreme_price": null,
-          "extreme_timestamp_ms": null,
-          "instrument_id": 244,
-          "semi_cycle_direction": null
-        }
-      ],
-      "executable_shorts": [
-        {
-          "candidate_key": "mexc:2507",
-          "cycle_age": null,
-          "decision_timestamp_ms": 1796169600000,
-          "direction": "short",
-          "distance_pct": "26.831601028660298",
-          "extreme_price": null,
-          "extreme_timestamp_ms": null,
-          "instrument_id": 2507,
-          "semi_cycle_direction": null
-        }
-      ],
-      "last_attempt_ms": null
-    },
-    "positions": [
-      {
-        "category": "crypto",
-        "entry_fee": "0.00000",
-        "entry_price": "17.5782",
-        "entry_timestamp_ms": 1796240377421,
-        "highest_since_entry": "17.5782",
-        "initial_margin_usdt": "49.21896",
-        "instrument_id": 1538,
-        "last_funding_timestamp_ms": 1796240377421,
-        "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "11.87",
-        "last_raw_unrealized_pnl_usdt": "-31.96592",
-        "last_recognized_unrealized_pnl_usdt": "-31.96592",
-        "leverage": "2",
-        "liquidation_price": "9.228555",
-        "lowest_since_entry": "17.5782",
-        "quantity": "5.6",
-        "side": "long",
-        "stop_price": "9.986218919209812",
-        "symbol": "EVAA_USDT",
-        "unresolved_funding_count": 0
       },
       {
-        "category": "unclassified",
-        "entry_fee": "0.0199414320",
-        "entry_price": "0.015316",
-        "entry_timestamp_ms": 1796240377421,
-        "highest_since_entry": "0.015316",
-        "initial_margin_usdt": "49.853580",
-        "instrument_id": 1511,
-        "last_funding_timestamp_ms": 1796240377421,
-        "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.012399",
-        "last_raw_unrealized_pnl_usdt": "18.989670",
-        "last_recognized_unrealized_pnl_usdt": "18.989670",
-        "leverage": "2",
-        "liquidation_price": "0.0225880368",
-        "lowest_since_entry": "0.015316",
-        "quantity": "6510",
-        "side": "short",
-        "stop_price": "0.027116536457194348",
-        "symbol": "BLESS_USDT",
-        "unresolved_funding_count": 0
+        "daily_drawdown_pct": "-19.77015981611459149520112994",
+        "daily_peak_nav": "87.0038085680",
+        "daily_return_pct": "-19.77015981611459149520112994",
+        "daily_starting_nav": "87.0038085680",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "87.0038085680",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "1.459664567658659986409199392",
+        "long_notional_usdt": "18.76280",
+        "nav": "69.8030165680",
+        "roi_pct": "-30.19698343200",
+        "short_notional_usdt": "83.126190",
+        "timestamp_ms": 1796378981332,
+        "utc_date": "2026-12-04"
       }
     ],
-    "realized_gross_pnl": "0",
+    "fees_paid": "0.0366408840",
+    "initial_capital": "100",
+    "last_decision_attempt_daily_bar_ms": 1796256000000,
+    "last_processed_daily_bar_ms": 1796256000000,
+    "last_snapshot_ms": 1796378981332,
+    "liquidation_shortfall_usdt": "33.3947880",
+    "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
+    "partial_realized_net_pnls": [],
+    "pending_entry_signal": null,
+    "positions": [],
+    "realized_gross_pnl": "-30.5481120",
     "schema_version": 1,
     "status": "INITIALIZED_PAPER_ONLY",
     "strategy_id": "volume-to-market-cap-first-positive-negative-coinpaprika-v3",
@@ -217,9 +164,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "3d6d688c4f905adef179ca5a7e1803234963c183797c69900c21866a3db66ea0",
-    "commit_sha": "b1521add5e515701037539dc8b1c68ce8c50a24b",
+    "batch_hash": "4e7990731f18379f48ca82990148e405e1e0789a386405bd26ffbe4ee14e752c",
+    "commit_sha": "7e97cc2e5435bf127928596d6a13c6d254bef927",
     "created": true,
-    "path": "events/2026/12/risk-1796327884650.json"
+    "path": "events/2026/12/risk-1796378981332.json"
   }
 }
