@@ -54542,10 +54542,10 @@
   "last_daily_workflow_bar_ms": 1796256000000,
   "last_processed_daily_bar_ms": 1796256000000,
   "last_research_daily_bar_ms": 1796256000000,
-  "last_snapshot_ms": 1796378981332,
+  "last_snapshot_ms": 1796410839523,
   "last_state_recovery_probe_ms": 1796238804982,
   "provider": "mexc",
   "schema_version": 1,
   "selected_provider": "mexc",
-  "updated_at_ms": 1796378981332
+  "updated_at_ms": 1796410839523
 }
