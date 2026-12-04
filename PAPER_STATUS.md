@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-04 10:11:44 UTC
-- Latest workflow run: [47313023624](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47313023624) · run #49, attempt 1 · success · schedule
+- Last report build: 2026-12-04 19:01:03 UTC
+- Latest workflow run: [47403687448](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47403687448) · run #50, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-03 00:00:00 UTC
-- Latest account event: 2026-12-04 10:09:41 UTC
+- Latest account event: 2026-12-04 19:00:39 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **READY**
-- Active USDT-settled cross-margin perpetuals: 1096
-- Strategy-eligible crypto/unclassified contracts: 609
-- Excluded tokenized-stock suffix contracts (overlaps category counts): 454
-- Excluded non-crypto categories: {'commodity': 14, 'equity': 155, 'fx': 6}
-- MEXC tickers received: 1096
+- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
+- Strategy-eligible crypto/unclassified contracts: —
+- Excluded tokenized-stock suffix contracts (overlaps category counts): —
+- Excluded non-crypto categories: {}
+- MEXC tickers received: 0
 - Missing tickers: 0
-- History bootstrap remaining: 0
+- History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1796256000000
-- Portfolio decision: `PAIR_STOP_FLATTENED`
+- Portfolio decision: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 45/48
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -69,8 +69,8 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | Gross exposure | 0.000× NAV |
 | Net exposure | 0.000× NAV |
 | Current drawdown from risk-window peak | -20.216% |
-| Lifetime / cross-session maximum drawdown | -31.069% |
-| Worst risk-session maximum drawdown | -19.770% |
+| Lifetime / cross-session maximum drawdown | -31.451% |
+| Worst risk-session maximum drawdown | -20.216% |
 | Sharpe ratio | Unavailable — sample gate not met |
 | Sortino ratio | Unavailable — sample gate not met |
 | Annualized daily volatility | Unavailable — sample gate not met |
@@ -82,7 +82,7 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-02 00:00:00 UTC | 100.00000000 | 100.00000000 | +0.000% | 2 |
 | 2026-12-02 19:39:37 UTC | 100.23226857 | 101.26434857 | +0.000% | 2 |
 | 2026-12-03 00:00:00 UTC | 101.26434857 | 87.00380857 | -14.082% | 1 |
-| 2026-12-04 00:00:00 UTC | 87.00380857 | 69.80301657 | -19.770% | 1 |
+| 2026-12-04 00:00:00 UTC | 87.00380857 | 69.41524712 | -20.216% | 2 |
 
 ## Open positions
 
