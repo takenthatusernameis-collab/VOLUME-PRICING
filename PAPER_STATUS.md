@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-05 09:50:04 UTC
-- Latest workflow run: [47506179749](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47506179749) · run #52, attempt 1 · failure · schedule
+- Last report build: 2026-12-05 18:29:20 UTC
+- Latest workflow run: [47553927116](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47553927116) · run #53, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-03 00:00:00 UTC
-- Latest account event: 2026-12-05 09:49:29 UTC
+- Latest account event: 2026-12-05 18:28:48 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -37,8 +37,8 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 1)
-- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 99.72830176722669771789327000 bps
+- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 2)
+- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 162.5578128821277304886257150 bps
 - USDC_USDT: ratio=0.0009223480450774361895570604286%, MEXC 24h change=0.0003, market-cap source=coingecko match=exact_coingecko_top_2000
 
 **Highest-ranked negative 24-hour change candidates (short side):**
@@ -85,7 +85,7 @@ The daily ranking and selected pair remain frozen for this UTC candle. Five-minu
 | 2026-12-02 19:39:37 UTC | 100.23226857 | 101.26434857 | +0.000% | 2 |
 | 2026-12-03 00:00:00 UTC | 101.26434857 | 87.00380857 | -14.082% | 1 |
 | 2026-12-04 00:00:00 UTC | 87.00380857 | 69.41524712 | -20.216% | 2 |
-| 2026-12-05 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 2 |
+| 2026-12-05 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 3 |
 
 ## Open positions
 
