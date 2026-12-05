@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-05T09:49:29.971000+00:00",
+  "last_run_utc": "2026-12-05T18:28:48.497000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "69.4152471160",
@@ -201,18 +201,37 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1796464169971,
         "utc_date": "2026-12-05"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "69.4152471160",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "69.4152471160",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "69.4152471160",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+10",
+        "long_notional_usdt": "0",
+        "nav": "69.4152471160",
+        "roi_pct": "-30.58475288400",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1796495328497,
+        "utc_date": "2026-12-05"
       }
     ],
     "fees_paid": "0.0366408840",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1796342400000,
     "last_processed_daily_bar_ms": 1796256000000,
-    "last_snapshot_ms": 1796464169971,
+    "last_snapshot_ms": 1796495328497,
     "liquidation_shortfall_usdt": "33.3947880",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
-      "attempt_count": 1,
+      "attempt_count": 2,
       "daily_bar_timestamp_ms": 1796342400000,
       "executable_longs": [
         {
@@ -240,7 +259,7 @@
           "semi_cycle_direction": null
         }
       ],
-      "last_attempt_ms": 1796464169971
+      "last_attempt_ms": 1796495328497
     },
     "positions": [],
     "realized_gross_pnl": "-30.5481120",
@@ -251,9 +270,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "be472ecb750ef7af52f2aecc576d56f3271683254f337c8cc0e67d837128f8d3",
-    "commit_sha": "ddc734af6a90e376ae08f7281f66612642844a74",
+    "batch_hash": "d988c5b3b64c9e575c58ef6c1a12956e08587b65a20a2ef03025c266c11db0de",
+    "commit_sha": "76979b8206aa8bf76c7a485468bd48a3bc77b78d",
     "created": true,
-    "path": "events/2026/12/snapshot-1796464169971.json"
+    "path": "events/2026/12/snapshot-1796495328497.json"
   }
 }
