@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-04T19:00:39.523000+00:00",
+  "last_run_utc": "2026-12-05T01:44:00.426000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "69.4152471160",
@@ -16,19 +16,19 @@
       }
     ],
     "daily_risk": {
-      "calendar_day_starting_nav": "87.0038085680",
+      "calendar_day_starting_nav": "69.4152471160",
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "87.0038085680",
-      "peak_timestamp_ms": 1796342400000,
-      "starting_nav": "87.0038085680",
+      "peak_nav": "69.4152471160",
+      "peak_timestamp_ms": 1796428800000,
+      "starting_nav": "69.4152471160",
       "starting_reference": "previous_utc_day_last_snapshot",
-      "starting_timestamp_ms": 1796342400000,
+      "starting_timestamp_ms": 1796428800000,
       "stop_reason": null,
       "stop_triggered": false,
       "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-04"
+      "utc_date": "2026-12-05"
     },
     "equity_curve": [
       {
@@ -163,17 +163,66 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1796410839523,
         "utc_date": "2026-12-04"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "69.4152471160",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "69.4152471160",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "69.4152471160",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+10",
+        "long_notional_usdt": "0",
+        "nav": "69.4152471160",
+        "roi_pct": "-30.58475288400",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1796435040426,
+        "utc_date": "2026-12-05"
       }
     ],
     "fees_paid": "0.0366408840",
     "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1796256000000,
+    "last_decision_attempt_daily_bar_ms": 1796342400000,
     "last_processed_daily_bar_ms": 1796256000000,
-    "last_snapshot_ms": 1796410839523,
+    "last_snapshot_ms": 1796435040426,
     "liquidation_shortfall_usdt": "33.3947880",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
-    "pending_entry_signal": null,
+    "pending_entry_signal": {
+      "attempt_count": 0,
+      "daily_bar_timestamp_ms": 1796342400000,
+      "executable_longs": [
+        {
+          "candidate_key": "mexc:335",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "9.223480450774362e-06",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 335,
+          "semi_cycle_direction": null
+        }
+      ],
+      "executable_shorts": [
+        {
+          "candidate_key": "mexc:1016",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "0.24522698351053288",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1016,
+          "semi_cycle_direction": null
+        }
+      ],
+      "last_attempt_ms": null
+    },
     "positions": [],
     "realized_gross_pnl": "-30.5481120",
     "schema_version": 1,
@@ -183,9 +232,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "c840e2548a80e15f60a8e8c2fe222badd2ad6b6a0c518c1318792ebc021d8e1e",
-    "commit_sha": "d01e87658d0cfdcf2a821d45b978d3c867fdff6d",
+    "batch_hash": "e1833a4c9c500f18541235a0c9661a397d6b852369d57e30d24835c7a45fd237",
+    "commit_sha": "b7c699e17992eb9c79499d6d143f5c4dec50c93a",
     "created": true,
-    "path": "events/2026/12/snapshot-1796410839523.json"
+    "path": "events/2026/12/risk-1796435040426.json"
   }
 }
