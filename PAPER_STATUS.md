@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-06 17:00:15 UTC
-- Latest workflow run: [47676326249](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47676326249) · run #56, attempt 1 · success · schedule
+- Last report build: 2026-12-06 23:12:59 UTC
+- Latest workflow run: [47714743112](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47714743112) · run #57, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-05 00:00:00 UTC
-- Latest account event: 2026-12-06 16:59:45 UTC
+- Latest account event: 2026-12-06 23:12:23 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -84,7 +84,7 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-03 00:00:00 UTC | 101.26434857 | 87.00380857 | -14.082% | 1 |
 | 2026-12-04 00:00:00 UTC | 87.00380857 | 69.41524712 | -20.216% | 2 |
 | 2026-12-05 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 3 |
-| 2026-12-06 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 3 |
+| 2026-12-06 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 4 |
 
 ## Open positions
 
