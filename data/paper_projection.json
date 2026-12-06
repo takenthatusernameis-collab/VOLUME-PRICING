@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-06T08:02:36.426000+00:00",
+  "last_run_utc": "2026-12-06T16:59:45.019000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "69.4152471160",
@@ -262,13 +262,32 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1796544156426,
         "utc_date": "2026-12-06"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "69.4152471160",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "69.4152471160",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "69.4152471160",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+10",
+        "long_notional_usdt": "0",
+        "nav": "69.4152471160",
+        "roi_pct": "-30.58475288400",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1796576385019,
+        "utc_date": "2026-12-06"
       }
     ],
     "fees_paid": "0.0366408840",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1796428800000,
     "last_processed_daily_bar_ms": 1796428800000,
-    "last_snapshot_ms": 1796544156426,
+    "last_snapshot_ms": 1796576385019,
     "liquidation_shortfall_usdt": "33.3947880",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
@@ -282,9 +301,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "7e680e49e7ce204cc4417f9f7971397c640dfc04ab6748084f2d4bd19337df65",
-    "commit_sha": "982f0711fa5335b267d13a9e7b75292ce922f9e5",
+    "batch_hash": "76fc226da2396d6d574cc2f0da9035257e87888eb85fbf5178393b34b53c3b56",
+    "commit_sha": "ff8ae41a415b9f316875446bea372865b243dab3",
     "created": true,
-    "path": "events/2026/12/snapshot-1796544156426.json"
+    "path": "events/2026/12/snapshot-1796576385019.json"
   }
 }
