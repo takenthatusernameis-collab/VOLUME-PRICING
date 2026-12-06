@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-06 00:32:36 UTC
-- Latest workflow run: [47587964443](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47587964443) · run #54, attempt 1 · success · schedule
+- Last report build: 2026-12-06 08:03:03 UTC
+- Latest workflow run: [47625784187](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47625784187) · run #55, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-05 00:00:00 UTC
-- Latest account event: 2026-12-06 00:30:36 UTC
+- Latest account event: 2026-12-06 08:02:36 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **READY**
-- Active USDT-settled cross-margin perpetuals: 1089
-- Strategy-eligible crypto/unclassified contracts: 606
-- Excluded tokenized-stock suffix contracts (overlaps category counts): 450
-- Excluded non-crypto categories: {'commodity': 14, 'equity': 151, 'fx': 6}
-- MEXC tickers received: 1089
+- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
+- Strategy-eligible crypto/unclassified contracts: —
+- Excluded tokenized-stock suffix contracts (overlaps category counts): —
+- Excluded non-crypto categories: {}
+- MEXC tickers received: 0
 - Missing tickers: 0
-- History bootstrap remaining: 0
+- History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1796428800000
-- Portfolio decision: `FLAT_NO_EXECUTABLE_PAIR`
+- Portfolio decision: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 45/48
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -84,7 +84,7 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-03 00:00:00 UTC | 101.26434857 | 87.00380857 | -14.082% | 1 |
 | 2026-12-04 00:00:00 UTC | 87.00380857 | 69.41524712 | -20.216% | 2 |
 | 2026-12-05 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 3 |
-| 2026-12-06 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 1 |
+| 2026-12-06 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 2 |
 
 ## Open positions
 
