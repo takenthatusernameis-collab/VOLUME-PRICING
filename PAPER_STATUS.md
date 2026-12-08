@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-07 15:45:15 UTC
-- Latest workflow run: [47857714448](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47857714448) · run #59, attempt 1 · failure · schedule
+- Last report build: 2026-12-08 04:43:27 UTC
+- Latest workflow run: [47988167481](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/47988167481) · run #60, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-05 00:00:00 UTC
-- Latest account event: 2026-12-07 15:44:33 UTC
+- Latest account event: 2026-12-08 04:40:38 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **EXECUTION_BLOCKED**
-- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
-- Strategy-eligible crypto/unclassified contracts: —
-- Excluded tokenized-stock suffix contracts (overlaps category counts): —
-- Excluded non-crypto categories: {}
-- MEXC tickers received: 0
+- Active USDT-settled cross-margin perpetuals: 1099
+- Strategy-eligible crypto/unclassified contracts: 604
+- Excluded tokenized-stock suffix contracts (overlaps category counts): 459
+- Excluded non-crypto categories: {'commodity': 15, 'equity': 162, 'fx': 6}
+- MEXC tickers received: 1099
 - Missing tickers: 0
-- History bootstrap remaining: not refreshed in snapshot mode
+- History bootstrap remaining: 0
 - API failures: 0
-- Latest completed daily candle (UTC ms): 1796515200000
-- Portfolio decision: `RETRY_EXECUTION_BLOCKED`
+- Latest completed daily candle (UTC ms): 1796601600000
+- Portfolio decision: `DAILY_REFRESH_BLOCKED:MEXCExecutionUnavailable:No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 135.464639839`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 45/48
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -37,30 +37,28 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 1)
-- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 153.0323504614069736553365000 bps
-- GANG_USDT: ratio=39.19825088876006621175188752%, MEXC 24h change=0.0017, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- BLUR_USDT: ratio=5.908829028110220239895569853%, MEXC 24h change=0.0529, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- MAGIC_USDT: ratio=2.039610484515560306619854326%, MEXC 24h change=0.0326, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- EDEN_USDT: ratio=1.913268400633443995358985755%, MEXC 24h change=0.0206, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- JASMY_USDT: ratio=1.344353015368723353745487329%, MEXC 24h change=0.0476, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- SSV_USDT: ratio=0.9509764646764843431756934987%, MEXC 24h change=0.024, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- TRB_USDT: ratio=0.8671657732984225030008105312%, MEXC 24h change=0.0053, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- ETHW_USDT: ratio=0.7814905675867078138402736456%, MEXC 24h change=0.0142, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- PEOPLE_USDT: ratio=0.6497315783196762159960797980%, MEXC 24h change=0.0195, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- UMA_USDT: ratio=0.6458085637296336169506655963%, MEXC 24h change=0.0149, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- GANG_USDT: ratio=18.53605566857587569888656022%, MEXC 24h change=0.0085, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- CLAUDIA_USDT: ratio=4.243608775639657260112182908%, MEXC 24h change=0.1048, market-cap source=coingecko match=exact_coingecko_top_2000
+- ALPINE_USDT: ratio=3.293382245080514234019370424%, MEXC 24h change=0.0009, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- EDEN_USDT: ratio=2.996746501698876144798575948%, MEXC 24h change=0.239, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- APE_USDT: ratio=2.295594943882158934346625469%, MEXC 24h change=0.1327, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- AXIS_USDT: ratio=2.141772388713308088167676657%, MEXC 24h change=0.0348, market-cap source=coingecko match=exact_coingecko_top_2000
+- BEL_USDT: ratio=1.985733152213279969557923487%, MEXC 24h change=0.0067, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- GTC_USDT: ratio=1.239099678493705515541619845%, MEXC 24h change=0.0188, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- MAGIC_USDT: ratio=1.133134123251525467584408538%, MEXC 24h change=0.0371, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- ETHW_USDT: ratio=0.7523196567212827799231916018%, MEXC 24h change=0.0278, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 
 **Highest-ranked negative 24-hour change candidates (short side):**
-- APE_USDT: ratio=3.519576833190000182994157773%, MEXC 24h change=-0.0136, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- ALPINE_USDT: ratio=3.220171499970995010838146997%, MEXC 24h change=-0.004, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- CLAUDIA_USDT: ratio=2.156819567837109493560736166%, MEXC 24h change=-0.0404, market-cap source=coingecko match=exact_coingecko_top_2000
-- AXIS_USDT: ratio=2.065259445207905612776472933%, MEXC 24h change=-0.0229, market-cap source=coingecko match=exact_coingecko_top_2000
-- BEL_USDT: ratio=1.977229210972672241336436146%, MEXC 24h change=-0.0199, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- YGG_USDT: ratio=1.607059461004060317435526688%, MEXC 24h change=-0.0043, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- WOO_USDT: ratio=1.469132451708142313052528974%, MEXC 24h change=-0.0379, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- INJ_USDT: ratio=1.394465630207499962366484460%, MEXC 24h change=-0.0462, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- GALA_USDT: ratio=1.286000845359224608992332151%, MEXC 24h change=-0.0129, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- GTC_USDT: ratio=1.136662325465597162523974708%, MEXC 24h change=-0.0053, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- BLUR_USDT: ratio=5.660137093221289606849077490%, MEXC 24h change=-0.0208, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- YGG_USDT: ratio=2.016526680812015537697097701%, MEXC 24h change=-0.0053, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- CORE_USDT: ratio=1.869306630834349763226663023%, MEXC 24h change=-0.0186, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- WOO_USDT: ratio=1.118282614981716252703714036%, MEXC 24h change=-0.0079, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- DYDX_USDT: ratio=0.9970097320211380386182418369%, MEXC 24h change=-0.0111, market-cap source=coingecko match=exact_coingecko_top_2000
+- LQTY_USDT: ratio=0.9199706314310210612163922031%, MEXC 24h change=-0.0053, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- GALA_USDT: ratio=0.8992533521169616035803564193%, MEXC 24h change=-0.0171, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- OP_USDT: ratio=0.8850641103235482774900129823%, MEXC 24h change=-0.0099, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- SSV_USDT: ratio=0.8765224001954498223939277526%, MEXC 24h change=-0.004, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- INJ_USDT: ratio=0.8499891066554090629880578013%, MEXC 24h change=-0.0186, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 
 The daily ranking and selected pair remain frozen for this UTC candle. Five-minute snapshots retry the same pair against fresh public order-book depth; no lower-ranked substitute is opened.
 
@@ -97,6 +95,7 @@ The daily ranking and selected pair remain frozen for this UTC candle. Five-minu
 | 2026-12-05 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 3 |
 | 2026-12-06 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 4 |
 | 2026-12-07 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 2 |
+| 2026-12-08 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 1 |
 
 ## Open positions
 
