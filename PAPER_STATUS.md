@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-09 01:47:42 UTC
-- Latest workflow run: [48207257471](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/48207257471) · run #62, attempt 1 · failure · schedule
+- Last report build: 2026-12-09 13:43:41 UTC
+- Latest workflow run: [48315294681](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/48315294681) · run #63, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-05 00:00:00 UTC
-- Latest account event: 2026-12-09 01:45:19 UTC
+- Latest account event: 2026-12-09 13:42:57 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **EXECUTION_BLOCKED**
-- Active USDT-settled cross-margin perpetuals: 1095
-- Strategy-eligible crypto/unclassified contracts: 604
-- Excluded tokenized-stock suffix contracts (overlaps category counts): 455
-- Excluded non-crypto categories: {'commodity': 15, 'equity': 158, 'fx': 6}
-- MEXC tickers received: 1095
+- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
+- Strategy-eligible crypto/unclassified contracts: —
+- Excluded tokenized-stock suffix contracts (overlaps category counts): —
+- Excluded non-crypto categories: {}
+- MEXC tickers received: 0
 - Missing tickers: 0
-- History bootstrap remaining: 0
+- History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1796688000000
-- Portfolio decision: `DAILY_REFRESH_BLOCKED:MEXCExecutionUnavailable:No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 110.013033701`
+- Portfolio decision: `RETRY_EXECUTION_BLOCKED`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 45/48
 - Market-cap API calls: CoinPaprika 3/642; CoinGecko 8/8
@@ -37,6 +37,8 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
+- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 1)
+- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 123.8992703405029557197541920 bps
 - EDEN_USDT: ratio=51.18802678301994194350553247%, MEXC 24h change=0.0432, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - APE_USDT: ratio=13.98870455816268821416043420%, MEXC 24h change=0.0048, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - BLUR_USDT: ratio=6.326867013682337969728437401%, MEXC 24h change=0.0163, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
@@ -96,7 +98,7 @@ The daily ranking and selected pair remain frozen for this UTC candle. Five-minu
 | 2026-12-06 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 4 |
 | 2026-12-07 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 2 |
 | 2026-12-08 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 2 |
-| 2026-12-09 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 1 |
+| 2026-12-09 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 2 |
 
 ## Open positions
 
