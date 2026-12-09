@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-09T01:45:19.638000+00:00",
+  "last_run_utc": "2026-12-09T13:42:57.738000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "69.4152471160",
@@ -395,18 +395,37 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1796780719638,
         "utc_date": "2026-12-09"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "69.4152471160",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "69.4152471160",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "69.4152471160",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+10",
+        "long_notional_usdt": "0",
+        "nav": "69.4152471160",
+        "roi_pct": "-30.58475288400",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1796823777738,
+        "utc_date": "2026-12-09"
       }
     ],
     "fees_paid": "0.0366408840",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1796688000000,
     "last_processed_daily_bar_ms": 1796428800000,
-    "last_snapshot_ms": 1796780719638,
+    "last_snapshot_ms": 1796823777738,
     "liquidation_shortfall_usdt": "33.3947880",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
-      "attempt_count": 0,
+      "attempt_count": 1,
       "daily_bar_timestamp_ms": 1796688000000,
       "executable_longs": [
         {
@@ -434,7 +453,7 @@
           "semi_cycle_direction": null
         }
       ],
-      "last_attempt_ms": null
+      "last_attempt_ms": 1796823777738
     },
     "positions": [],
     "realized_gross_pnl": "-30.5481120",
@@ -445,9 +464,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "ccb76620ff0743fce90245986c46e3141fa70869947083e51665ea544dd1f8fe",
-    "commit_sha": "89c143d9bbbed335a1b8b5ced8e425ff43fb065b",
+    "batch_hash": "dc9f30bc0e786bbf467529c3d39aaeb131864dd836028a9f17113a8d8a10b314",
+    "commit_sha": "764cdb9994080db94018709e8bc4d8b0818a16ce",
     "created": true,
-    "path": "events/2026/12/risk-1796780719638.json"
+    "path": "events/2026/12/snapshot-1796823777738.json"
   }
 }
