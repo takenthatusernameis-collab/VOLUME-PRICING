@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-12 03:36:37 UTC
-- Latest workflow run: [48925673844](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/48925673844) · run #67, attempt 1 · success · schedule
+- Last report build: 2026-12-12 18:53:13 UTC
+- Latest workflow run: [49012597026](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/49012597026) · run #68, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-11 00:00:00 UTC
-- Latest account event: 2026-12-12 03:34:11 UTC
+- Latest account event: 2026-12-12 18:52:29 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **READY**
-- Active USDT-settled cross-margin perpetuals: 1099
-- Strategy-eligible crypto/unclassified contracts: 606
-- Excluded tokenized-stock suffix contracts (overlaps category counts): 456
-- Excluded non-crypto categories: {'commodity': 15, 'equity': 160, 'fx': 6}
-- MEXC tickers received: 1099
+- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
+- Strategy-eligible crypto/unclassified contracts: —
+- Excluded tokenized-stock suffix contracts (overlaps category counts): —
+- Excluded non-crypto categories: {}
+- MEXC tickers received: 2
 - Missing tickers: 0
-- History bootstrap remaining: 0
+- History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1796947200000
-- Portfolio decision: `PAIR_REBUILT`
+- Portfolio decision: `EMERGENCY_BOOK_FLATTENED`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 46/48
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -67,19 +67,19 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **90.93706837 USDT** |
-| Total return | -9.063% |
-| Cash | 89.48459837 USDT |
-| Unrealized P&L | +1.45247000 USDT |
-| Fees paid | 0.12338963 USDT |
+| **NAV** | **67.57352334 USDT** |
+| Total return | -32.426% |
+| Cash | 67.57352334 USDT |
+| Unrealized P&L | +0.00000000 USDT |
+| Fees paid | 0.16164466 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 33.39478800 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 1.960× NAV |
-| Net exposure | 0.009× NAV |
-| Current drawdown from risk-window peak | +0.000% |
-| Lifetime / cross-session maximum drawdown | -31.451% |
-| Worst risk-session maximum drawdown | -20.216% |
+| Gross exposure | 0.000× NAV |
+| Net exposure | 0.000× NAV |
+| Current drawdown from risk-window peak | -25.692% |
+| Lifetime / cross-session maximum drawdown | -33.326% |
+| Worst risk-session maximum drawdown | -25.754% |
 | Sharpe ratio | Unavailable — sample gate not met |
 | Sortino ratio | Unavailable — sample gate not met |
 | Annualized daily volatility | Unavailable — sample gate not met |
@@ -101,14 +101,13 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-11 00:00:00 UTC | 69.41524712 | 69.41524712 | +0.000% | 1 |
 | 2026-12-11 10:25:51 UTC | 69.95279537 | 69.95279537 | +0.000% | 1 |
 | 2026-12-12 00:00:00 UTC | 90.54582537 | 90.54582537 | +0.000% | 1 |
-| 2026-12-12 03:35:57 UTC | 90.93706837 | 90.93706837 | +0.000% | 1 |
+| 2026-12-12 03:35:57 UTC | 90.93706837 | 67.51687837 | -25.754% | 2 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| PREDICT_USDT | long | 101 | 0.8809712871287128712871287129 | 0.8786 | 88.738600 |
-| EDEN_USDT | short | 1151 | 0.07924 | 0.07777 | 89.513270 |
+| No open positions yet | — | — | — | — | — |
 
 ## Primary path — equal exposure
 
