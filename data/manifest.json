@@ -55233,10 +55233,10 @@
   "last_daily_workflow_bar_ms": 1797033600000,
   "last_processed_daily_bar_ms": 1796947200000,
   "last_research_daily_bar_ms": 1797033600000,
-  "last_snapshot_ms": 1797148193370,
+  "last_snapshot_ms": 1797203711315,
   "last_state_recovery_probe_ms": 1796238804982,
   "provider": "mexc",
   "schema_version": 1,
   "selected_provider": "mexc",
-  "updated_at_ms": 1797148193370
+  "updated_at_ms": 1797203711315
 }
