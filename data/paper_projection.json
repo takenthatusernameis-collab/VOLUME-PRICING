@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-14T10:52:25.466000+00:00",
+  "last_run_utc": "2026-12-15T08:05:54.577000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "67.54654230880000000000000000",
@@ -36,21 +36,19 @@
       }
     ],
     "daily_risk": {
-      "calendar_day_starting_nav": "67.57352333600000000000000000",
+      "calendar_day_starting_nav": "67.53547630880000000000000000",
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "67.53547630880000000000000000",
-      "peak_timestamp_ms": 1797245642087,
-      "risk_window_reset_at_ms": 1797245642087,
-      "risk_window_reset_reason": "daily_portfolio_full_refresh",
+      "peak_nav": "77.98962830880000000000000000",
+      "peak_timestamp_ms": 1797321954577,
       "starting_nav": "67.53547630880000000000000000",
-      "starting_reference": "daily_portfolio_full_refresh",
-      "starting_timestamp_ms": 1797245642087,
+      "starting_reference": "previous_utc_day_last_snapshot",
+      "starting_timestamp_ms": 1797292800000,
       "stop_reason": null,
       "stop_triggered": false,
       "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-14"
+      "utc_date": "2026-12-15"
     },
     "emergency_liquidation_pending": false,
     "equity_curve": [
@@ -642,17 +640,66 @@
         "short_notional_usdt": "67.571392",
         "timestamp_ms": 1797245642087,
         "utc_date": "2026-12-14"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "77.98962830880000000000000000",
+        "daily_return_pct": "15.47949695682801346852888760",
+        "daily_starting_nav": "67.53547630880000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "67.53547630880000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "1.747229637516100063139527996",
+        "long_notional_usdt": "73.31883",
+        "nav": "77.98962830880000000000000000",
+        "roi_pct": "-22.01037169120000000000000000",
+        "short_notional_usdt": "62.946960",
+        "timestamp_ms": 1797321954577,
+        "utc_date": "2026-12-15"
       }
     ],
     "fees_paid": "0.1886256912",
     "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1797120000000,
+    "last_decision_attempt_daily_bar_ms": 1797206400000,
     "last_processed_daily_bar_ms": 1797120000000,
-    "last_snapshot_ms": 1797245642087,
+    "last_snapshot_ms": 1797321954577,
     "liquidation_shortfall_usdt": "33.3947880",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
-    "pending_entry_signal": null,
+    "pending_entry_signal": {
+      "attempt_count": 0,
+      "daily_bar_timestamp_ms": 1797206400000,
+      "executable_longs": [
+        {
+          "candidate_key": "mexc:1016",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797206400000,
+          "direction": "long",
+          "distance_pct": "0.18954348304172386",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1016,
+          "semi_cycle_direction": null
+        }
+      ],
+      "executable_shorts": [
+        {
+          "candidate_key": "mexc:163",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797206400000,
+          "direction": "short",
+          "distance_pct": "0.7452248924268944",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 163,
+          "semi_cycle_direction": null
+        }
+      ],
+      "last_attempt_ms": null
+    },
     "positions": [
       {
         "category": "unclassified",
@@ -664,9 +711,9 @@
         "instrument_id": 163,
         "last_funding_timestamp_ms": 1797245642087,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.14031",
-        "last_raw_unrealized_pnl_usdt": "0.07215",
-        "last_recognized_unrealized_pnl_usdt": "0.07215",
+        "last_mark_price": "0.15243",
+        "last_raw_unrealized_pnl_usdt": "5.90187",
+        "last_recognized_unrealized_pnl_usdt": "5.90187",
         "leverage": "2",
         "liquidation_price": "0.073612032",
         "lowest_since_entry": "0.14016",
@@ -686,9 +733,9 @@
         "instrument_id": 324,
         "last_funding_timestamp_ms": 1797245642087,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.005684",
-        "last_raw_unrealized_pnl_usdt": "-0.083216",
-        "last_recognized_unrealized_pnl_usdt": "-0.083216",
+        "last_mark_price": "0.005295",
+        "last_raw_unrealized_pnl_usdt": "4.541216",
+        "last_recognized_unrealized_pnl_usdt": "4.541216",
         "leverage": "2",
         "liquidation_price": "0.0083724396",
         "lowest_since_entry": "0.005677",
@@ -703,13 +750,13 @@
     "schema_version": 1,
     "status": "INITIALIZED_PAPER_ONLY",
     "strategy_id": "volume-to-market-cap-first-positive-negative-coinpaprika-v3",
-    "unresolved_funding_count": 0
+    "unresolved_funding_count": 2
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "8a2f5c47a28edd0fc7ece3ab63b3060eec2ce412e24ea288176dde3a84ba2ed1",
-    "commit_sha": "fa8d17c5c6e7b5b9ab2c4fdf5a70d8fd4d0e1754",
+    "batch_hash": "04757e37d699753ddfc3914232a181ba8afb7428b056d7ce95d020cc437d5c53",
+    "commit_sha": "c968170493ecceaf5d3e8861239b14f460517539",
     "created": true,
-    "path": "events/2026/12/daily-1797120000000.json"
+    "path": "events/2026/12/risk-1797321954577.json"
   }
 }
