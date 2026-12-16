@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-16 14:54:18 UTC
-- Latest workflow run: [49825283644](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/49825283644) · run #74, attempt 1 · success · schedule
+- Last report build: 2026-12-16 22:28:29 UTC
+- Latest workflow run: [49920848081](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/49920848081) · run #75, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-15 00:00:00 UTC
-- Latest account event: 2026-12-16 14:53:38 UTC
+- Latest account event: 2026-12-16 22:27:58 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -27,7 +27,7 @@
 - History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1797292800000
-- Portfolio decision: `PENDING_SIGNAL_EXPIRED_ON_NEW_DAILY_CANDLE`
+- Portfolio decision: `EMERGENCY_STOP_ACTIVE_BOOK_ALREADY_FLAT`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 46/48
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -37,7 +37,6 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Pending pair retry: \`PENDING_SIGNAL_EXPIRED_ON_NEW_DAILY_CANDLE\` (attempt —)
 - BLUR_USDT: ratio=5.414080297812226104990603350%, MEXC 24h change=0.0027, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - ALPINE_USDT: ratio=3.036801435902358171428036324%, MEXC 24h change=0.026, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - APE_USDT: ratio=3.018634364694253680037309555%, MEXC 24h change=0.0503, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
@@ -107,7 +106,7 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-14 00:00:00 UTC | 67.57352334 | 67.57352334 | +0.000% | 1 |
 | 2026-12-14 10:54:02 UTC | 67.53547631 | 67.53547631 | +0.000% | 1 |
 | 2026-12-15 00:00:00 UTC | 67.53547631 | 77.98962831 | +0.000% | 1 |
-| 2026-12-16 00:00:00 UTC | 77.98962831 | 37.81831494 | -51.522% | 2 |
+| 2026-12-16 00:00:00 UTC | 77.98962831 | 37.81831494 | -51.522% | 3 |
 
 ## Open positions
 
