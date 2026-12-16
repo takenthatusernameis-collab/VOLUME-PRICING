@@ -1,15 +1,17 @@
 {
-  "last_run_utc": "2026-12-15T08:05:54.577000+00:00",
+  "last_run_utc": "2026-12-16T03:41:49.968000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
-    "cash": "67.54654230880000000000000000",
+    "cash": "37.81831494240000000000000000",
     "closed_trade_net_pnls": [
       "-46.7580120",
       "16.1732591160",
       "-2.727764248",
       "22.833152168",
       "-5.425013140000000000000000003",
-      "-16.522098560"
+      "-16.522098560",
+      "-32.023056000",
+      "2.2678476064"
     ],
     "confirmed_funding": "0",
     "currency": "USDT",
@@ -33,22 +35,27 @@
       {
         "nav": "67.53547630880000000000000000",
         "timestamp_ms": 1797120000000
+      },
+      {
+        "nav": "37.81831494240000000000000000",
+        "timestamp_ms": 1797292800000
       }
     ],
     "daily_risk": {
-      "calendar_day_starting_nav": "67.53547630880000000000000000",
+      "calendar_day_starting_nav": "77.98962830880000000000000000",
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
-      "flattened": false,
+      "flatten_error": null,
+      "flattened": true,
       "peak_nav": "77.98962830880000000000000000",
-      "peak_timestamp_ms": 1797321954577,
-      "starting_nav": "67.53547630880000000000000000",
+      "peak_timestamp_ms": 1797379200000,
+      "starting_nav": "77.98962830880000000000000000",
       "starting_reference": "previous_utc_day_last_snapshot",
-      "starting_timestamp_ms": 1797292800000,
-      "stop_reason": null,
-      "stop_triggered": false,
-      "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-15"
+      "starting_timestamp_ms": 1797379200000,
+      "stop_reason": "COMBINED_PORTFOLIO_DAILY_DRAWDOWN_LIMIT",
+      "stop_triggered": true,
+      "stop_triggered_at_ms": 1797392509968,
+      "utc_date": "2026-12-16"
     },
     "emergency_liquidation_pending": false,
     "equity_curve": [
@@ -659,14 +666,33 @@
         "short_notional_usdt": "62.946960",
         "timestamp_ms": 1797321954577,
         "utc_date": "2026-12-15"
+      },
+      {
+        "daily_drawdown_pct": "-51.52230043833410289689327696",
+        "daily_peak_nav": "77.98962830880000000000000000",
+        "daily_return_pct": "-51.52230043833410289689327696",
+        "daily_starting_nav": "77.98962830880000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "77.98962830880000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": true,
+        "emergency_stop_triggered": true,
+        "gross_exposure": "2.365046465225090652338193237",
+        "long_notional_usdt": "24.19911",
+        "nav": "37.80757770080000000000000000",
+        "roi_pct": "-62.19242229920000000000000000",
+        "short_notional_usdt": "65.217568",
+        "timestamp_ms": 1797392509968,
+        "utc_date": "2026-12-16"
       }
     ],
-    "fees_paid": "0.1886256912",
+    "fees_paid": "0.2064802216",
     "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1797206400000,
-    "last_processed_daily_bar_ms": 1797120000000,
-    "last_snapshot_ms": 1797321954577,
-    "liquidation_shortfall_usdt": "33.3947880",
+    "last_decision_attempt_daily_bar_ms": 1797292800000,
+    "last_processed_daily_bar_ms": 1797292800000,
+    "last_snapshot_ms": 1797392509968,
+    "liquidation_shortfall_usdt": "44.728131164",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
@@ -700,53 +726,8 @@
       ],
       "last_attempt_ms": null
     },
-    "positions": [
-      {
-        "category": "unclassified",
-        "entry_fee": "0.013483392",
-        "entry_price": "0.14016",
-        "entry_timestamp_ms": 1797245642087,
-        "highest_since_entry": "0.14016",
-        "initial_margin_usdt": "33.70848",
-        "instrument_id": 163,
-        "last_funding_timestamp_ms": 1797245642087,
-        "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.15243",
-        "last_raw_unrealized_pnl_usdt": "5.90187",
-        "last_recognized_unrealized_pnl_usdt": "5.90187",
-        "leverage": "2",
-        "liquidation_price": "0.073612032",
-        "lowest_since_entry": "0.14016",
-        "quantity": "481",
-        "side": "long",
-        "stop_price": "0.07178649998052201",
-        "symbol": "EDEN_USDT",
-        "unresolved_funding_count": 0
-      },
-      {
-        "category": "crypto",
-        "entry_fee": "0.0134976352",
-        "entry_price": "0.005677",
-        "entry_timestamp_ms": 1797245642087,
-        "highest_since_entry": "0.005677",
-        "initial_margin_usdt": "33.744088",
-        "instrument_id": 324,
-        "last_funding_timestamp_ms": 1797245642087,
-        "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.005295",
-        "last_raw_unrealized_pnl_usdt": "4.541216",
-        "last_recognized_unrealized_pnl_usdt": "4.541216",
-        "leverage": "2",
-        "liquidation_price": "0.0083724396",
-        "lowest_since_entry": "0.005677",
-        "quantity": "11888",
-        "side": "short",
-        "stop_price": "0.0081409794202417831",
-        "symbol": "CORE_USDT",
-        "unresolved_funding_count": 0
-      }
-    ],
-    "realized_gross_pnl": "-32.26483200000000000000000000",
+    "positions": [],
+    "realized_gross_pnl": "-61.97520483600000000000000000",
     "schema_version": 1,
     "status": "INITIALIZED_PAPER_ONLY",
     "strategy_id": "volume-to-market-cap-first-positive-negative-coinpaprika-v3",
@@ -754,9 +735,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "04757e37d699753ddfc3914232a181ba8afb7428b056d7ce95d020cc437d5c53",
-    "commit_sha": "c968170493ecceaf5d3e8861239b14f460517539",
+    "batch_hash": "b0023ed49bcd8a45978ce3317ee235546b80253a04d47efbc4c0ebe188ba8332",
+    "commit_sha": "7ce93e3834d358cd2a71873b9279880af77e7653",
     "created": true,
-    "path": "events/2026/12/risk-1797321954577.json"
+    "path": "events/2026/12/risk-1797392509968.json"
   }
 }
