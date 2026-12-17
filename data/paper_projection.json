@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-17T15:35:52.605000+00:00",
+  "last_run_utc": "2026-12-17T19:57:02.196000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "37.81831494240000000000000000",
@@ -779,18 +779,37 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1797521752605,
         "utc_date": "2026-12-17"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "37.81831494240000000000000000",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "37.81831494240000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "37.81831494240000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+26",
+        "long_notional_usdt": "0",
+        "nav": "37.81831494240000000000000000",
+        "roi_pct": "-62.18168505760000000000000000",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1797537422196,
+        "utc_date": "2026-12-17"
       }
     ],
     "fees_paid": "0.2064802216",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1797379200000,
     "last_processed_daily_bar_ms": 1797292800000,
-    "last_snapshot_ms": 1797521752605,
+    "last_snapshot_ms": 1797537422196,
     "liquidation_shortfall_usdt": "44.728131164",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
-      "attempt_count": 2,
+      "attempt_count": 3,
       "daily_bar_timestamp_ms": 1797379200000,
       "executable_longs": [
         {
@@ -818,7 +837,7 @@
           "semi_cycle_direction": null
         }
       ],
-      "last_attempt_ms": 1797521752605
+      "last_attempt_ms": 1797537422196
     },
     "positions": [],
     "realized_gross_pnl": "-61.97520483600000000000000000",
@@ -829,9 +848,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "1b041f9be840d709d19c3a4f46cd0492ba79c0c8df3bd5bb38cbe2229f88b32e",
-    "commit_sha": "f78d8b8e6acaaf655ad953b586a578ac95463b20",
+    "batch_hash": "695972851095ea49b94bfcde01abbc93f1a6f3fa3dedbee09cb5c30f502ce803",
+    "commit_sha": "2342c774779cdc73e44d1addac6ca3e80c0ec1c4",
     "created": true,
-    "path": "events/2026/12/snapshot-1797521752605.json"
+    "path": "events/2026/12/snapshot-1797537422196.json"
   }
 }
