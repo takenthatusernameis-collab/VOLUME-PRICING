@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-17T23:24:29.924000+00:00",
+  "last_run_utc": "2026-12-18T02:35:58.198000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "37.81831494240000000000000000",
@@ -47,14 +47,14 @@
       "flatten_attempts": 0,
       "flattened": false,
       "peak_nav": "37.81831494240000000000000000",
-      "peak_timestamp_ms": 1797465600000,
+      "peak_timestamp_ms": 1797552000000,
       "starting_nav": "37.81831494240000000000000000",
       "starting_reference": "previous_utc_day_last_snapshot",
-      "starting_timestamp_ms": 1797465600000,
+      "starting_timestamp_ms": 1797552000000,
       "stop_reason": null,
       "stop_triggered": false,
       "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-17"
+      "utc_date": "2026-12-18"
     },
     "emergency_liquidation_pending": false,
     "equity_curve": [
@@ -817,26 +817,45 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1797549869924,
         "utc_date": "2026-12-17"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "37.81831494240000000000000000",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "37.81831494240000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "37.81831494240000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+26",
+        "long_notional_usdt": "0",
+        "nav": "37.81831494240000000000000000",
+        "roi_pct": "-62.18168505760000000000000000",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1797561358198,
+        "utc_date": "2026-12-18"
       }
     ],
     "fees_paid": "0.2064802216",
     "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1797379200000,
+    "last_decision_attempt_daily_bar_ms": 1797465600000,
     "last_processed_daily_bar_ms": 1797292800000,
-    "last_snapshot_ms": 1797549869924,
+    "last_snapshot_ms": 1797561358198,
     "liquidation_shortfall_usdt": "44.728131164",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
-      "attempt_count": 4,
-      "daily_bar_timestamp_ms": 1797379200000,
+      "attempt_count": 0,
+      "daily_bar_timestamp_ms": 1797465600000,
       "executable_longs": [
         {
           "candidate_key": "mexc:1016",
           "cycle_age": null,
-          "decision_timestamp_ms": 1797379200000,
+          "decision_timestamp_ms": 1797465600000,
           "direction": "long",
-          "distance_pct": "0.19426082306896866",
+          "distance_pct": "0.1498153880098528",
           "extreme_price": null,
           "extreme_timestamp_ms": null,
           "instrument_id": 1016,
@@ -845,18 +864,18 @@
       ],
       "executable_shorts": [
         {
-          "candidate_key": "mexc:163",
+          "candidate_key": "mexc:282",
           "cycle_age": null,
-          "decision_timestamp_ms": 1797379200000,
+          "decision_timestamp_ms": 1797465600000,
           "direction": "short",
-          "distance_pct": "0.5449866931530452",
+          "distance_pct": "0.02999753172312968",
           "extreme_price": null,
           "extreme_timestamp_ms": null,
-          "instrument_id": 163,
+          "instrument_id": 282,
           "semi_cycle_direction": null
         }
       ],
-      "last_attempt_ms": 1797549869924
+      "last_attempt_ms": null
     },
     "positions": [],
     "realized_gross_pnl": "-61.97520483600000000000000000",
@@ -867,9 +886,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "38afe34643325456af503572173e99437d1bb9772fda661328bc9e1bb2536867",
-    "commit_sha": "57e7eb5ba0a1aaa900b2666e52c579e37261166e",
+    "batch_hash": "e5796635daee77a5c48f5257e1dc92b2b65426ba3888bc9a7f93ef90ee98882c",
+    "commit_sha": "709779eeef82d4198fc4c05808bbae5e94621970",
     "created": true,
-    "path": "events/2026/12/snapshot-1797549869924.json"
+    "path": "events/2026/12/risk-1797561358198.json"
   }
 }
