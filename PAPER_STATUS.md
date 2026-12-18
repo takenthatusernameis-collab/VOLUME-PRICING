@@ -1,6 +1,6 @@
-# BOOTSTRAPPING PAPER STATUS — VOLUME PRICING $100 USDT
+# EXECUTION BLOCKED — PAPER ONLY — VOLUME PRICING $100 USDT
 
-**BOOTSTRAPPING · PAPER ONLY · NO LIVE ORDERS**
+**EXECUTION BLOCKED · PAPER ONLY · NO LIVE ORDERS**
 
 **Correct workflow:** [Open active workflow](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/workflows/volume-pricing-paper-cycle.yml)
 
@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-18 19:55:16 UTC
-- Latest workflow run: [50376304249](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50376304249) · run #84, attempt 1 · failure · schedule
+- Last report build: 2026-12-18 23:20:18 UTC
+- Latest workflow run: [50409246478](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50409246478) · run #85, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-15 00:00:00 UTC
-- Latest account event: 2026-12-18 15:23:36 UTC
+- Latest account event: 2026-12-18 23:19:37 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
-- Coverage state: **BOOTSTRAPPING**
+- Coverage state: **EXECUTION_BLOCKED**
 - Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
 - Strategy-eligible crypto/unclassified contracts: —
 - Excluded tokenized-stock suffix contracts (overlaps category counts): —
 - Excluded non-crypto categories: {}
 - MEXC tickers received: 0
 - Missing tickers: 0
-- History bootstrap remaining: 0
+- History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1797465600000
-- Portfolio decision: `FAILED`
+- Portfolio decision: `RETRY_EXECUTION_BLOCKED`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 46/48
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -37,9 +37,8 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Cycle error: `GitHubStateError: GitHub API transport failed: Remote end closed connection without response`
-- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 2)
-- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 81.19925046845721424109931000 bps
+- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 3)
+- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: GANG_USDT: ExecutionImpactExceeded: Modeled shortfall 216.9349195241427571728481500 bps
 - GANG_USDT: ratio=14.98153880098528129072439427%, MEXC 24h change=0.0682, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - EDEN_USDT: ratio=14.68834149587562769202965589%, MEXC 24h change=0.0414, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - BLUR_USDT: ratio=4.915206353594772891371797099%, MEXC 24h change=0.019, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
@@ -63,7 +62,7 @@ Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating ma
 - DYDX_USDT: ratio=1.000444877215132388663210810%, MEXC 24h change=-0.0139, market-cap source=coingecko match=exact_coingecko_top_2000
 - GALA_USDT: ratio=0.9700830601734605917670797484%, MEXC 24h change=-0.0071, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 
-Portfolio entry remains blocked until MEXC history and ticker coverage pass.
+The daily ranking and selected pair remain frozen for this UTC candle. Five-minute snapshots retry the same pair against fresh public order-book depth; no lower-ranked substitute is opened.
 
 ## Current performance
 
@@ -111,7 +110,7 @@ Portfolio entry remains blocked until MEXC history and ticker coverage pass.
 | 2026-12-15 00:00:00 UTC | 67.53547631 | 77.98962831 | +0.000% | 1 |
 | 2026-12-16 00:00:00 UTC | 77.98962831 | 37.81831494 | -51.522% | 3 |
 | 2026-12-17 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 5 |
-| 2026-12-18 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 3 |
+| 2026-12-18 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 4 |
 
 ## Open positions
 
