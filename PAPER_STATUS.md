@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-20 15:46:48 UTC
-- Latest workflow run: [50645811085](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50645811085) · run #94, attempt 1 · failure · schedule
+- Last report build: 2026-12-20 19:38:57 UTC
+- Latest workflow run: [50670693577](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50670693577) · run #95, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-15 00:00:00 UTC
-- Latest account event: 2026-12-20 15:46:05 UTC
+- Latest account event: 2026-12-20 19:38:08 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -37,8 +37,8 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 3)
-- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: KIMCHI_USDT: ExecutionImpactExceeded: Modeled shortfall 129.8701298701298701298701300 b
+- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 4)
+- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: KIMCHI_USDT: ExecutionImpactExceeded: Modeled shortfall 233.8634237605238540692235700 b
 - KIMCHI_USDT: ratio=1148.505725140820783998160708%, MEXC 24h change=0.015, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - AXIS_USDT: ratio=2.645481625825749557206759179%, MEXC 24h change=0.0293, market-cap source=coingecko match=exact_coingecko_top_2000
 - CORE_USDT: ratio=1.909999870126616431228198655%, MEXC 24h change=0.0043, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
@@ -112,7 +112,7 @@ The daily ranking and selected pair remain frozen for this UTC candle. Five-minu
 | 2026-12-17 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 5 |
 | 2026-12-18 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 4 |
 | 2026-12-19 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 5 |
-| 2026-12-20 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 4 |
+| 2026-12-20 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 5 |
 
 ## Open positions
 
