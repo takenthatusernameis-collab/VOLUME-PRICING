@@ -7,9 +7,9 @@
   "emergency_exits": [],
   "emergency_risk_status": "MONITORING_ONLY_NO_STRATEGY_DECISIONS",
   "entry_retry": {
-    "attempt_count": 3,
+    "attempt_count": 4,
     "daily_bar_timestamp_ms": 1797638400000,
-    "error": "MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: KIMCHI_USDT: ExecutionImpactExceeded: Modeled shortfall 129.8701298701298701298701300 b",
+    "error": "MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: KIMCHI_USDT: ExecutionImpactExceeded: Modeled shortfall 233.8634237605238540692235700 b",
     "status": "RETRY_EXECUTION_BLOCKED"
   },
   "excluded_or_unranked_sample": [],
@@ -1086,6 +1086,25 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1797781565412,
         "utc_date": "2026-12-20"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "37.81831494240000000000000000",
+        "daily_return_pct": "0",
+        "daily_starting_nav": "37.81831494240000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "37.81831494240000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "0E+26",
+        "long_notional_usdt": "0",
+        "nav": "37.81831494240000000000000000",
+        "roi_pct": "-62.18168505760000000000000000",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1797795488236,
+        "utc_date": "2026-12-20"
       }
     ],
     "fees_paid": "0.2064802216",
@@ -1131,7 +1150,7 @@
     "nav": "37.81831494240000000000000000",
     "roi_pct": "-62.18168505760000000000000000",
     "short_notional_usdt": "0",
-    "timestamp_ms": 1797781565412,
+    "timestamp_ms": 1797795488236,
     "utc_date": "2026-12-20"
   },
   "position_ticker_errors": [],
@@ -1140,12 +1159,12 @@
   "research_long_top": [],
   "research_refresh_performed": false,
   "research_short_top": [],
-  "run_utc": "2026-12-20T15:46:05.412000+00:00",
+  "run_utc": "2026-12-20T19:38:08.236000+00:00",
   "state_event": {
-    "batch_hash": "2b5f5b374474c034dc894b751b4e4e30fd3d4d3b7757fc2326ae7806698cba32",
-    "commit_sha": "abeb7b3a793a235071b0457c5557710e5572993b",
+    "batch_hash": "99d6b54c31d3f0acda54bda74cfe8c7028dac1b0e7e9af0bac1617dded235856",
+    "commit_sha": "f0a96cef0dd48709207ab59d0ab0cc461108ba91",
     "created": true,
-    "path": "events/2026/12/snapshot-1797781565412.json"
+    "path": "events/2026/12/snapshot-1797795488236.json"
   },
   "state_write_mode": "UNPROTECTED_SINGLE_WRITER_APPEND_ONLY",
   "ticker_coverage": 0,
