@@ -5,8 +5,8 @@
 - Account: `mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3`
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-20 22:50:17 UTC
-- Latest workflow: [50690784745](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50690784745)
+- Generated: 2026-12-21 01:41:06 UTC
+- Latest workflow: [50708661781](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50708661781)
 - Recorded primary events: **16**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
