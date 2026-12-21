@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-21 07:53:28 UTC
-- Latest workflow run: [50754921860](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50754921860) · run #98, attempt 1 · failure · schedule
+- Last report build: 2026-12-21 17:25:13 UTC
+- Latest workflow run: [50857289040](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50857289040) · run #99, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-15 00:00:00 UTC
-- Latest account event: 2026-12-21 07:52:47 UTC
+- Latest account event: 2026-12-21 17:24:21 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -37,7 +37,7 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 1)
+- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 2)
 - Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: KIMCHI_USDT: MEXCAPIError: MEXC order book has an empty side for KIMCHI_USDT
 - KIMCHI_USDT: ratio=1210.019548868617462385973226%, MEXC 24h change=0.2044, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - BLUR_USDT: ratio=5.508444608133323230218416716%, MEXC 24h change=0.0197, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
@@ -109,7 +109,7 @@ The daily ranking and selected pair remain frozen for this UTC candle. Five-minu
 | 2026-12-18 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 4 |
 | 2026-12-19 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 5 |
 | 2026-12-20 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 6 |
-| 2026-12-21 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 2 |
+| 2026-12-21 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 3 |
 
 ## Open positions
 
