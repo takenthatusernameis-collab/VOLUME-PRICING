@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-22 04:24:02 UTC
-- Latest workflow run: [50971011934](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50971011934) · run #101, attempt 1 · success · schedule
+- Last report build: 2026-12-22 11:51:59 UTC
+- Latest workflow run: [51050063006](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51050063006) · run #102, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-21 00:00:00 UTC
-- Latest account event: 2026-12-22 04:21:15 UTC
+- Latest account event: 2026-12-22 11:50:35 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **READY**
-- Active USDT-settled cross-margin perpetuals: 1074
-- Strategy-eligible crypto/unclassified contracts: 593
-- Excluded tokenized-stock suffix contracts (overlaps category counts): 441
-- Excluded non-crypto categories: {'commodity': 15, 'equity': 164, 'fx': 6}
-- MEXC tickers received: 1074
+- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
+- Strategy-eligible crypto/unclassified contracts: —
+- Excluded tokenized-stock suffix contracts (overlaps category counts): —
+- Excluded non-crypto categories: {}
+- MEXC tickers received: 2
 - Missing tickers: 0
-- History bootstrap remaining: 0
+- History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1797811200000
-- Portfolio decision: `PAIR_REBUILT`
+- Portfolio decision: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 43/44
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -67,16 +67,16 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **37.69866558 USDT** |
-| Total return | -62.301% |
+| **NAV** | **39.31014558 USDT** |
+| Total return | -60.690% |
 | Cash | 37.80321558 USDT |
-| Unrealized P&L | -0.10455000 USDT |
+| Unrealized P&L | +1.50693000 USDT |
 | Fees paid | 0.22157959 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 44.72813116 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 2.005× NAV |
-| Net exposure | 0.000× NAV |
+| Gross exposure | 1.918× NAV |
+| Net exposure | 0.041× NAV |
 | Current drawdown from risk-window peak | +0.000% |
 | Lifetime / cross-session maximum drawdown | -62.772% |
 | Worst risk-session maximum drawdown | -51.522% |
@@ -113,14 +113,14 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-20 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 6 |
 | 2026-12-21 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 4 |
 | 2026-12-22 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 1 |
-| 2026-12-22 04:22:53 UTC | 37.69866558 | 37.69866558 | +0.000% | 1 |
+| 2026-12-22 04:22:53 UTC | 37.69866558 | 39.31014558 | +0.000% | 2 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| BLUR_USDT | long | 13630 | 0.002774 | 0.002774 | 37.809620 |
-| EDEN_USDT | short | 615 | 0.06128 | 0.06145 | 37.791750 |
+| BLUR_USDT | long | 13630 | 0.002774 | 0.002825 | 38.504750 |
+| EDEN_USDT | short | 615 | 0.06128 | 0.05996 | 36.875400 |
 
 ## Primary path — equal exposure
 
