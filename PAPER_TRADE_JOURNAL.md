@@ -5,9 +5,9 @@
 - Account: `mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3`
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-21 23:45:12 UTC
-- Latest workflow: [50927994560](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50927994560)
-- Recorded primary events: **16**
+- Generated: 2026-12-22 04:24:02 UTC
+- Latest workflow: [50971011934](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/50971011934)
+- Recorded primary events: **18**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -27,5 +27,7 @@
 | 2026-12-14 10:54:02 UTC | CORE_USDT | short | OPENED | 11888 | 0.005677 | 0.0134976352 | — | — | `daily_portfolio_decision-daily-1797120000000` |
 | 2026-12-16 03:41:49 UTC | EDEN_USDT | long | CLOSED | 481 | 0.14016 | 0.013483392 | — | — | `paper_risk_update-risk-1797392509968` |
 | 2026-12-16 03:41:49 UTC | CORE_USDT | short | CLOSED | 11888 | 0.005677 | 0.0134976352 | — | — | `paper_risk_update-risk-1797392509968` |
+| 2026-12-22 04:22:53 UTC | BLUR_USDT | long | OPENED | 13630 | 0.002774 | 0.0075619240 | — | — | `daily_portfolio_decision-daily-1797811200000` |
+| 2026-12-22 04:22:53 UTC | EDEN_USDT | short | OPENED | 615 | 0.06128 | 0.007537440 | — | — | `daily_portfolio_decision-daily-1797811200000` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
