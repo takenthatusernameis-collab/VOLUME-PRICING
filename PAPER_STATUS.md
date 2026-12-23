@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-23 17:38:00 UTC
-- Latest workflow run: [51396342161](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51396342161) · run #107, attempt 1 · success · schedule
+- Last report build: 2026-12-23 22:11:53 UTC
+- Latest workflow run: [51450107104](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51450107104) · run #108, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-22 00:00:00 UTC
-- Latest account event: 2026-12-23 17:37:13 UTC
+- Latest account event: 2026-12-23 22:10:56 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -63,17 +63,17 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **38.90837173 USDT** |
-| Total return | -61.092% |
+| **NAV** | **39.74723773 USDT** |
+| Total return | -60.253% |
 | Cash | 39.62085173 USDT |
-| Unrealized P&L | -0.71248000 USDT |
+| Unrealized P&L | +0.12638600 USDT |
 | Fees paid | 0.25262344 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 44.72813116 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 2.057× NAV |
-| Net exposure | 0.015× NAV |
-| Current drawdown from risk-window peak | -1.764% |
+| Gross exposure | 2.013× NAV |
+| Net exposure | 0.007× NAV |
+| Current drawdown from risk-window peak | +0.000% |
 | Lifetime / cross-session maximum drawdown | -63.321% |
 | Worst risk-session maximum drawdown | -51.522% |
 | Sharpe ratio | Unavailable — sample gate not met |
@@ -111,14 +111,14 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-22 00:00:00 UTC | 37.81831494 | 37.81831494 | +0.000% | 1 |
 | 2026-12-22 04:22:53 UTC | 37.69866558 | 39.03008558 | -5.514% | 4 |
 | 2026-12-23 00:00:00 UTC | 39.48717558 | 39.48717558 | +0.000% | 1 |
-| 2026-12-23 03:31:26 UTC | 39.60716573 | 38.90837173 | -1.764% | 3 |
+| 2026-12-23 03:31:26 UTC | 39.60716573 | 39.74723773 | -1.764% | 4 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| GTC_USDT | long | 402.2 | 0.09866 | 0.09876 | 39.721272 |
-| ALPINE_USDT | short | 193 | 0.2049 | 0.2088 | 40.298400 |
+| GTC_USDT | long | 402.2 | 0.09866 | 0.09979 | 40.135538 |
+| ALPINE_USDT | short | 193 | 0.2049 | 0.2066 | 39.873800 |
 
 ## Primary path — equal exposure
 
