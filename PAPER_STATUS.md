@@ -8,8 +8,8 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-24 09:22:23 UTC
-- Latest workflow run: [51554461984](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51554461984) · run #110, attempt 1 · success · schedule
+- Last report build: 2026-12-24 16:39:33 UTC
+- Latest workflow run: [51626666391](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51626666391) · run #111, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-23 00:00:00 UTC
 - Latest account event: 2026-12-24 09:21:36 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
@@ -22,12 +22,12 @@
 - Strategy-eligible crypto/unclassified contracts: —
 - Excluded tokenized-stock suffix contracts (overlaps category counts): —
 - Excluded non-crypto categories: {}
-- MEXC tickers received: 2
-- Missing tickers: 0
+- MEXC tickers received: 0
+- Missing tickers: 2
 - History bootstrap remaining: not refreshed in snapshot mode
 - API failures: 0
 - Latest completed daily candle (UTC ms): 1797984000000
-- Portfolio decision: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
+- Portfolio decision: `UNAVAILABLE_STALE_OR_MISSING_POSITION_MARK`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 43/44
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
