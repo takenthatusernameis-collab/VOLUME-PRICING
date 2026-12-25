@@ -5,9 +5,9 @@
 - Account: `mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3`
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-24 21:34:41 UTC
-- Latest workflow: [51670782531](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51670782531)
-- Recorded primary events: **26**
+- Generated: 2026-12-25 01:47:38 UTC
+- Latest workflow: [51703807822](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/51703807822)
+- Recorded primary events: **30**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -37,5 +37,9 @@
 | 2026-12-24 02:39:31 UTC | ALPINE_USDT | short | CLOSED | 193 | 0.2049 | 0.00790914 | — | — | `daily_portfolio_decision-daily-1797984000000` |
 | 2026-12-24 02:41:18 UTC | GALA_USDT | long | OPENED | 47810 | 0.000815 | 0.000000 | — | — | `daily_portfolio_decision-daily-1797984000000` |
 | 2026-12-24 02:41:18 UTC | BLUR_USDT | short | OPENED | 13550 | 0.002871 | 0.0077804100 | — | — | `daily_portfolio_decision-daily-1797984000000` |
+| 2026-12-25 01:45:06 UTC | GALA_USDT | long | CLOSED | 47810 | 0.000815 | 0.000000 | — | — | `daily_portfolio_decision-daily-1798070400000` |
+| 2026-12-25 01:45:06 UTC | BLUR_USDT | short | CLOSED | 13550 | 0.002871 | 0.0077804100 | — | — | `daily_portfolio_decision-daily-1798070400000` |
+| 2026-12-25 01:46:52 UTC | GALA_USDT | long | OPENED | 46690 | 0.00094 | 0.00000 | — | — | `daily_portfolio_decision-daily-1798070400000` |
+| 2026-12-25 01:46:52 UTC | BLUR_USDT | short | OPENED | 14890 | 0.002943 | 0.0087642540 | — | — | `daily_portfolio_decision-daily-1798070400000` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
