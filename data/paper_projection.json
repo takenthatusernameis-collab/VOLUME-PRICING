@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-26T00:49:55.531000+00:00",
+  "last_run_utc": "2026-12-26T06:48:02.283000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "41.66813762960000000000000000",
@@ -1607,13 +1607,32 @@
         "short_notional_usdt": "41.66980",
         "timestamp_ms": 1798246301441,
         "utc_date": "2026-12-26"
+      },
+      {
+        "daily_drawdown_pct": "-5.648370672631718341656537560",
+        "daily_peak_nav": "41.76177762960000000000000000",
+        "daily_return_pct": "-5.192059121789336906908059000",
+        "daily_starting_nav": "41.56077778360000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "daily_portfolio_full_refresh",
+        "drawdown_window_starting_nav": "41.76177762960000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "2.055036907702766343678015260",
+        "long_notional_usdt": "39.30465",
+        "nav": "39.40291762960000000000000000",
+        "roi_pct": "-60.59708237040000000000000000",
+        "short_notional_usdt": "41.66980",
+        "timestamp_ms": 1798267682283,
+        "utc_date": "2026-12-26"
       }
     ],
     "fees_paid": "0.3101575344",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1798156800000,
     "last_processed_daily_bar_ms": 1798156800000,
-    "last_snapshot_ms": 1798246301441,
+    "last_snapshot_ms": 1798267682283,
     "liquidation_shortfall_usdt": "44.728131164",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
@@ -1629,9 +1648,9 @@
         "instrument_id": 2502,
         "last_funding_timestamp_ms": 1798246301441,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.07171",
-        "last_raw_unrealized_pnl_usdt": "0.00000",
-        "last_recognized_unrealized_pnl_usdt": "0.00000",
+        "last_mark_price": "0.06765",
+        "last_raw_unrealized_pnl_usdt": "-2.35886",
+        "last_recognized_unrealized_pnl_usdt": "-2.35886",
         "leverage": "2",
         "liquidation_price": "0.037662092",
         "lowest_since_entry": "0.07171",
@@ -1668,13 +1687,13 @@
     "schema_version": 1,
     "status": "INITIALIZED_PAPER_ONLY",
     "strategy_id": "volume-to-market-cap-first-positive-negative-coinpaprika-v3",
-    "unresolved_funding_count": 2
+    "unresolved_funding_count": 1
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "b421cf003b64d57169681353e42e962133c7365bb883961e529adbb190dde49a",
-    "commit_sha": "5525a772e74d1aaae002ae02e21db21b4d8f3b16",
+    "batch_hash": "d6de8dde2047b5a77aa2d653ce7d7c6194d8cd31bce6189de132772c26c1b837",
+    "commit_sha": "dab2af5eab1e5ec0eddfb75caacd78e8598d70eb",
     "created": true,
-    "path": "events/2026/12/daily-1798156800000.json"
+    "path": "events/2026/12/snapshot-1798267682283.json"
   }
 }
