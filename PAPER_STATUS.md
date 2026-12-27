@@ -8,26 +8,26 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-26 22:20:41 UTC
-- Latest workflow run: [52017082151](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/52017082151) · run #121, attempt 1 · success · schedule
-- Latest processed daily candle: 2026-12-25 00:00:00 UTC
-- Latest account event: 2026-12-26 22:19:14 UTC
+- Last report build: 2026-12-27 01:46:33 UTC
+- Latest workflow run: [52039581907](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/52039581907) · run #122, attempt 1 · success · schedule
+- Latest processed daily candle: 2026-12-26 00:00:00 UTC
+- Latest account event: 2026-12-27 01:43:40 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC universe and data coverage
 
 - Coverage state: **READY**
-- Active USDT-settled cross-margin perpetuals: not refreshed in snapshot mode
-- Strategy-eligible crypto/unclassified contracts: —
-- Excluded tokenized-stock suffix contracts (overlaps category counts): —
-- Excluded non-crypto categories: {}
-- MEXC tickers received: 2
+- Active USDT-settled cross-margin perpetuals: 1073
+- Strategy-eligible crypto/unclassified contracts: 593
+- Excluded tokenized-stock suffix contracts (overlaps category counts): 440
+- Excluded non-crypto categories: {'commodity': 15, 'equity': 164, 'fx': 6}
+- MEXC tickers received: 1073
 - Missing tickers: 0
-- History bootstrap remaining: not refreshed in snapshot mode
+- History bootstrap remaining: 0
 - API failures: 0
-- Latest completed daily candle (UTC ms): 1798156800000
-- Portfolio decision: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
+- Latest completed daily candle (UTC ms): 1798243200000
+- Portfolio decision: `PAIR_REBUILT`
 - Market-cap provider: coinpaprika+coingecko — Powered by CoinPaprika; Powered by CoinGecko
 - Fresh market-cap matches: 43/44
 - Market-cap API calls: CoinPaprika 2/642; CoinGecko 8/8
@@ -37,22 +37,25 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- AXIS_USDT: ratio=4.045152647257936073077681481%, MEXC 24h change=0.0309, market-cap source=coingecko match=exact_coingecko_top_2000
-- ALPINE_USDT: ratio=2.965809024142008629560758968%, MEXC 24h change=0.0133, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- BLUR_USDT: ratio=2.633394785992870969889061697%, MEXC 24h change=0.0041, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- EDEN_USDT: ratio=2.100988021823082066354907928%, MEXC 24h change=0.0135, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- TRB_USDT: ratio=2.060119944990827975646847120%, MEXC 24h change=0.0141, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- CLAUDIA_USDT: ratio=1.835376090828496003148865970%, MEXC 24h change=0.1135, market-cap source=coingecko match=exact_coingecko_top_2000
-- MAGIC_USDT: ratio=1.800049468509318859653117138%, MEXC 24h change=0.0171, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- BEL_USDT: ratio=1.796169065344120521150746873%, MEXC 24h change=0.0104, market-cap source=coingecko match=exact_coingecko_top_2000
-- OP_USDT: ratio=1.412175611331515819409782857%, MEXC 24h change=0.0105, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- GTC_USDT: ratio=1.360045620241926334588116823%, MEXC 24h change=0.0209, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- BEL_USDT: ratio=2.133632205562634300064170651%, MEXC 24h change=0.0147, market-cap source=coingecko match=exact_coingecko_top_2000
+- SSV_USDT: ratio=0.9403038678025014225765140646%, MEXC 24h change=0.0034, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- API3_USDT: ratio=0.6554235795152420798921130847%, MEXC 24h change=0.0594, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- UMA_USDT: ratio=0.5371323104303912187984673370%, MEXC 24h change=0.0023, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- LUNC_USDT: ratio=0.4633076236259070009358738293%, MEXC 24h change=0.0078, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- CELO_USDT: ratio=0.4053515260095332019237873384%, MEXC 24h change=0.0135, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- OKB_USDT: ratio=0.01475928987505746366433320111%, MEXC 24h change=0.0072, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 
 **Highest-ranked negative 24-hour change candidates (short side):**
-- GALA_USDT: ratio=6.543150519112120253346194295%, MEXC 24h change=-0.0176, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- KAS_USDT: ratio=0.3849814837931629835191628899%, MEXC 24h change=-0.0004, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- GMX_USDT: ratio=0.1705326858928907779365881137%, MEXC 24h change=-0.001, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
-- PREDICT_USDT: ratio=0.1301514474821051527378992275%, MEXC 24h change=-0.0091, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- ALPINE_USDT: ratio=3.040400263715483459400346305%, MEXC 24h change=-0.0028, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- BLUR_USDT: ratio=3.020428541480604336496740726%, MEXC 24h change=-0.013, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- AXIS_USDT: ratio=2.616001083349000814473860116%, MEXC 24h change=-0.0053, market-cap source=coingecko match=exact_coingecko_top_2000
+- CLAUDIA_USDT: ratio=2.325769283089432497470219972%, MEXC 24h change=-0.0162, market-cap source=coingecko match=exact_coingecko_top_2000
+- EDEN_USDT: ratio=1.920312235154653030310747956%, MEXC 24h change=-0.0532, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- MAGIC_USDT: ratio=1.758220357685459276043435901%, MEXC 24h change=-0.0049, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- INJ_USDT: ratio=1.527930334968478992478053305%, MEXC 24h change=-0.0005, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- GTC_USDT: ratio=1.287677529897617299920014434%, MEXC 24h change=-0.0048, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- YGG_USDT: ratio=1.152406066179441511971063868%, MEXC 24h change=-0.0189, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
+- GALA_USDT: ratio=1.069800602475729118297295579%, MEXC 24h change=-0.0127, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 
 The daily ranking is frozen for this UTC candle. Five-minute runs update paper NAV, funding, risk and any pending-entry retry. No live orders are submitted.
 
@@ -61,16 +64,16 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **42.33826763 USDT** |
-| Total return | -57.662% |
-| Cash | 41.66813763 USDT |
-| Unrealized P&L | +0.67013000 USDT |
-| Fees paid | 0.31015753 USDT |
+| **NAV** | **41.46319016 USDT** |
+| Total return | -58.537% |
+| Cash | 41.50984016 USDT |
+| Unrealized P&L | -0.04665000 USDT |
+| Fees paid | 0.34295500 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 44.72813116 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 1.898× NAV |
-| Net exposure | 0.013× NAV |
+| Gross exposure | 1.998× NAV |
+| Net exposure | 0.003× NAV |
 | Current drawdown from risk-window peak | +0.000% |
 | Lifetime / cross-session maximum drawdown | -63.925% |
 | Worst risk-session maximum drawdown | -51.522% |
@@ -116,13 +119,15 @@ The daily ranking is frozen for this UTC candle. Five-minute runs update paper N
 | 2026-12-25 01:46:52 UTC | 43.72871778 | 41.56077778 | -4.958% | 4 |
 | 2026-12-26 00:00:00 UTC | 41.63649778 | 41.63649778 | +0.000% | 1 |
 | 2026-12-26 00:51:41 UTC | 41.76177763 | 42.33826763 | -5.648% | 5 |
+| 2026-12-27 00:00:00 UTC | 41.63593763 | 41.63593763 | +0.000% | 1 |
+| 2026-12-27 01:45:27 UTC | 41.46319016 | 41.46319016 | +0.000% | 1 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| AXIS_USDT | long | 581 | 0.07171 | 0.06964 | 40.460840 |
-| GALA_USDT | short | 46820 | 0.000892 | 0.000852 | 39.890640 |
+| BEL_USDT | long | 539 | 0.07703 | 0.07698 | 41.492220 |
+| ALPINE_USDT | short | 197 | 0.2098 | 0.2099 | 41.350300 |
 
 ## Primary path — equal exposure
 
@@ -136,9 +141,9 @@ This chart is a **visual-only counterfactual**, not an executed account. It reus
 
 At each rebalance, the quieter leg receives the larger share using inverse 30-completed-day realized volatility. The path retains the same total gross exposure and 2x per-leg leverage cap as the primary book; no volatility-matching leverage overlay is applied. Estimates use only data available at that rebalance.
 
-- Latest long / short allocation: **44.4% / 55.6%** of alternative gross notional.
+- Latest long / short allocation: **44.9% / 55.1%** of alternative gross notional.
 - Gross-exposure multiplier (fixed): **1.000×**.
-- Estimated base volatility reduction before leverage: **+2.29%**.
+- Estimated base volatility reduction before leverage: **+7.34%**.
 - Volatility observations used: **30**; status: `INVERSE_VOLATILITY_UNLEVERED`.
 
 ![Inverse-volatility alternative equity curve](alternative_path_equity_curve.svg)
