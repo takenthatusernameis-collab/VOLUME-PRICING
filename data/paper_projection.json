@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-27T01:43:40.963000+00:00",
+  "last_run_utc": "2026-12-27T07:49:02.802000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-volume-pricing-coinpaprika-100usdt-v3",
     "cash": "41.50984016360000000000000000",
@@ -80,8 +80,8 @@
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "41.46319016360000000000000000",
-      "peak_timestamp_ms": 1798335927903,
+      "peak_nav": "44.76058016360000000000000000",
+      "peak_timestamp_ms": 1798357742802,
       "risk_window_reset_at_ms": 1798335927903,
       "risk_window_reset_reason": "daily_portfolio_full_refresh",
       "starting_nav": "41.46319016360000000000000000",
@@ -1727,13 +1727,32 @@
         "short_notional_usdt": "41.3503",
         "timestamp_ms": 1798335927903,
         "utc_date": "2026-12-27"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "44.76058016360000000000000000",
+        "daily_return_pct": "5.721331243856765532414929000",
+        "daily_starting_nav": "42.33826762960000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "daily_portfolio_full_refresh",
+        "drawdown_window_starting_nav": "41.46319016360000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "1.931501103962603241327929837",
+        "long_notional_usdt": "44.94721",
+        "nav": "44.76058016360000000000000000",
+        "roi_pct": "-55.23941983640000000000000000",
+        "short_notional_usdt": "41.5079",
+        "timestamp_ms": 1798357742802,
+        "utc_date": "2026-12-27"
       }
     ],
     "fees_paid": "0.3429550004",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1798243200000,
     "last_processed_daily_bar_ms": 1798243200000,
-    "last_snapshot_ms": 1798335927903,
+    "last_snapshot_ms": 1798357742802,
     "liquidation_shortfall_usdt": "44.728131164",
     "margin_model": "isolated_simulation_95pct_initial_margin_loss_cap",
     "partial_realized_net_pnls": [],
@@ -1749,9 +1768,9 @@
         "instrument_id": 262,
         "last_funding_timestamp_ms": 1798335927903,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.07698",
-        "last_raw_unrealized_pnl_usdt": "-0.02695",
-        "last_recognized_unrealized_pnl_usdt": "-0.02695",
+        "last_mark_price": "0.08339",
+        "last_raw_unrealized_pnl_usdt": "3.42804",
+        "last_recognized_unrealized_pnl_usdt": "3.42804",
         "leverage": "2",
         "liquidation_price": "0.040471562",
         "lowest_since_entry": "0.07703",
@@ -1771,9 +1790,9 @@
         "instrument_id": 282,
         "last_funding_timestamp_ms": 1798335927903,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.2099",
-        "last_raw_unrealized_pnl_usdt": "-0.0197",
-        "last_recognized_unrealized_pnl_usdt": "-0.0197",
+        "last_mark_price": "0.2107",
+        "last_raw_unrealized_pnl_usdt": "-0.1773",
+        "last_recognized_unrealized_pnl_usdt": "-0.1773",
         "leverage": "2",
         "liquidation_price": "0.30941304",
         "lowest_since_entry": "0.2098",
@@ -1788,13 +1807,13 @@
     "schema_version": 1,
     "status": "INITIALIZED_PAPER_ONLY",
     "strategy_id": "volume-to-market-cap-first-positive-negative-coinpaprika-v3",
-    "unresolved_funding_count": 2
+    "unresolved_funding_count": 1
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "4cc776887aa2776d9092a526d1f524343680de9278023c9dee5841e24a73bd9c",
-    "commit_sha": "1b16f1983c435b4fb2341dee49f5b6b90ca76af3",
+    "batch_hash": "0996d74e18831fb1d49176704e3b9aae3ca64e7cc99d30f4d750593489937bab",
+    "commit_sha": "9f21bc6bb950de83862e656fa775db7e7a3ff6e8",
     "created": true,
-    "path": "events/2026/12/daily-1798243200000.json"
+    "path": "events/2026/12/snapshot-1798357742802.json"
   }
 }
