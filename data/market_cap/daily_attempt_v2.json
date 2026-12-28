@@ -3,14 +3,14 @@
   "cache_version": 2,
   "coingecko_api_calls_used": 8,
   "coinpaprika_api_calls_used": 2,
-  "completed_at_ms": 1798335912736,
-  "decision_date": "2026-12-27",
+  "completed_at_ms": 1798426063788,
+  "decision_date": "2026-12-28",
   "providers": [
     "coinpaprika",
     "coingecko"
   ],
   "required_symbols": 44,
   "resolved_symbols": 43,
-  "started_at_ms": 1798335824425,
+  "started_at_ms": 1798425975407,
   "status": "COMPLETED"
 }

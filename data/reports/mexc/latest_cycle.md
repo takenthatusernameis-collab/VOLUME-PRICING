@@ -1,47 +1,70 @@
 # MEXC High-Low ATH/ATL Paper Research
 
-- Run (UTC): 2026-12-27T22:58:55.357000+00:00
-- Active cross-margin USDT perpetuals: not refreshed in snapshot mode
-- Bootstrap remaining: not refreshed in snapshot mode
-- History coverage gate: not checked in snapshot mode
+- Run (UTC): 2026-12-28T02:49:11.233270+00:00
+- Active cross-margin USDT perpetuals: 1073
+- Bootstrap remaining: 0
+- History coverage gate: True
 - State write mode: UNPROTECTED_SINGLE_WRITER_APPEND_ONLY
 - Paper simulation enabled: True
-- Decision: MONITORING_ONLY_NO_STRATEGY_DECISIONS
+- Decision: PAIR_REBUILT
 
 ## Research long ranking — closest to ATH
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
+| BEL_USDT | 0.053190127339293264 | None |
+| AXIS_USDT | 0.034535422413788076 | None |
+| PREDICT_USDT | 0.0012499185034571816 | None |
 
 ## Research short ranking — closest to ATL
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
+| BLUR_USDT | 0.0759024228614699 | None |
+| ALPINE_USDT | 0.030320752923421138 | None |
+| CLAUDIA_USDT | 0.02114258760408781 | None |
+| TRB_USDT | 0.020675079820445523 | None |
+| EDEN_USDT | 0.01563811681637774 | None |
+| YGG_USDT | 0.015539849099567413 | None |
+| GTC_USDT | 0.013119063197052947 | None |
+| APE_USDT | 0.009944957316564093 | None |
+| OP_USDT | 0.009641431204471166 | None |
+| SSV_USDT | 0.009562938669645598 | None |
+| LQTY_USDT | 0.009340385944568817 | None |
+| GALA_USDT | 0.009130900644602886 | None |
+| INJ_USDT | 0.008529243812536225 | None |
+| WOO_USDT | 0.00801438452029866 | None |
+| ETHW_USDT | 0.007456396978347783 | None |
+| DYDX_USDT | 0.006999674878414771 | None |
+| API3_USDT | 0.006923949431976258 | None |
+| USTC_USDT | 0.00645550777000578 | None |
+| UMA_USDT | 0.00634629189599874 | None |
+| PEOPLE_USDT | 0.00596611474593072 | None |
 
 ## Data completeness
 
-- Ticker coverage: 2
+- Ticker coverage: 1073
 - Missing latest daily bars: 0
-- All-time history verified: not refreshed
-- All-time history unverified: not refreshed
-- Observed missing daily timestamps: not refreshed
-- Missing provider listing timestamps: not refreshed
+- All-time history verified: 84
+- All-time history unverified: 989
+- Observed missing daily timestamps: 2622
+- Missing provider listing timestamps: 0
 - API failures: 0
-- Excluded/unranked records sampled: 0
+- Excluded/unranked records sampled: 1
 
 ## Portfolio accounting
 
 - Currency: USDT
-- Cash: 41.50984016360000000000000000
-- NAV: 43.95948016360000000000000000
-- Realized gross P&L: -58.14720483600000000000000000
-- Unrealized P&L: 2.44964000000000000000000000
-- Fees paid: 0.3429550004
+- Cash: 49.31276909960000000000000000
+- NAV: 48.84943909960000000000000000
+- Realized gross P&L: -50.28724483600000000000000000
+- Unrealized P&L: -0.46333000000000000000000000
+- Fees paid: 0.3999860644
 - Confirmed funding: 0
-- Gross exposure: 1.926069409485622773703240216
-- Net exposure: 0.06001458593644906038008033129
+- Gross exposure: 2.019440792326472717205274709
+- Net exposure: -0.0005128001561885921441926123745
 - Open positions: 2
-- Closed trades: 18
+- Closed trades: 20
 - Performance report status: METRICS_UNAVAILABLE
 
 ## Daily equity curve
@@ -60,5 +83,6 @@
 | 2026-12-24T00:00:00+00:00 | 43.72871778360000000000000000 |
 | 2026-12-25T00:00:00+00:00 | 41.76177762960000000000000000 |
 | 2026-12-26T00:00:00+00:00 | 41.46319016360000000000000000 |
+| 2026-12-27T00:00:00+00:00 | 48.84943909960000000000000000 |
 
 No exchange orders were submitted. All execution records are simulated.
