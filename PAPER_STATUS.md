@@ -8,10 +8,10 @@
 - Strategy generation: `volume-to-market-cap-first-positive-negative-coinpaprika-v3`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2027-01-01 10:39:40 UTC
-- Latest workflow run: [53126620586](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/53126620586) · run #142, attempt 1 · failure · schedule
+- Last report build: 2027-01-01 18:32:42 UTC
+- Latest workflow run: [53180986498](https://github.com/takenthatusernameis-collab/VOLUME-PRICING/actions/runs/53180986498) · run #143, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-30 00:00:00 UTC
-- Latest account event: 2027-01-01 10:37:26 UTC
+- Latest account event: 2027-01-01 18:31:23 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -37,8 +37,8 @@
 Numerator: MEXC rolling 24-hour USDT quote turnover. Denominator: circulating market capitalization in USD.
 
 **Highest-ranked positive 24-hour change candidates (long side):**
-- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 1)
-- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: CLAUDIA_USDT: ExecutionImpactExceeded: Modeled shortfall 141.9531383615529331280998800 
+- Pending pair retry: \`RETRY_EXECUTION_BLOCKED\` (attempt 2)
+- Execution check: MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: CLAUDIA_USDT: ExecutionImpactExceeded: Modeled shortfall 100.7646367486631398429297560 
 - BLUR_USDT: ratio=4.479289218787934811117455073%, MEXC 24h change=0.0091, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - ALPINE_USDT: ratio=3.255766487612583554370364043%, MEXC 24h change=0.0264, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
 - TRB_USDT: ratio=2.537010364532069702065693006%, MEXC 24h change=0.0033, market-cap source=coinpaprika match=exact_coinpaprika_top_2000
