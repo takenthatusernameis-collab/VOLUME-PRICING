@@ -7,9 +7,9 @@
   "emergency_exits": [],
   "emergency_risk_status": "UNAVAILABLE_STALE_OR_MISSING_POSITION_MARK",
   "entry_retry": {
-    "attempt_count": 1,
+    "attempt_count": 2,
     "daily_bar_timestamp_ms": 1798675200000,
-    "error": "MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: CLAUDIA_USDT: ExecutionImpactExceeded: Modeled shortfall 141.9531383615529331280998800 ",
+    "error": "MEXCExecutionUnavailable: No candidate pair passed independent NAV sizing and public-depth checks; 1 fill attempt(s) failed; last failure: CLAUDIA_USDT: ExecutionImpactExceeded: Modeled shortfall 100.7646367486631398429297560 ",
     "status": "RETRY_EXECUTION_BLOCKED"
   },
   "excluded_or_unranked_sample": [],
@@ -37,20 +37,20 @@
   "portfolio": null,
   "portfolio_snapshot": null,
   "position_ticker_errors": [
-    "MAGIC_USDT: ticker failed freshness gate (timestamp_ms=1798799860232, age_ms=-13425, mark_price=0.08124)",
-    "AXIS_USDT: ticker failed freshness gate (timestamp_ms=1798799860232, age_ms=-13425, mark_price=0.07102)"
+    "MAGIC_USDT: ticker failed freshness gate (timestamp_ms=1798828298415, age_ms=-14811, mark_price=0.07969)",
+    "AXIS_USDT: ticker failed freshness gate (timestamp_ms=1798828298415, age_ms=-14811, mark_price=0.07179)"
   ],
   "private_endpoints_used": false,
   "provider": "mexc",
   "research_long_top": [],
   "research_refresh_performed": false,
   "research_short_top": [],
-  "run_utc": "2027-01-01T10:37:26.807000+00:00",
+  "run_utc": "2027-01-01T18:31:23.604000+00:00",
   "state_event": {
-    "batch_hash": "fe5916bd74d379bd6686a2524d7da872ad197f6504048f9db32e56585f5929cc",
-    "commit_sha": "61679d907f8a596c3e8c94666839f1d05f448d86",
+    "batch_hash": "0130fbaf7b0a8651e179b981fdfa4a6403be55f2b4122ca8f7c47eff1a3f962f",
+    "commit_sha": "84c57aec0adbe0eb70844a7e6aa8bed22013ce56",
     "created": true,
-    "path": "events/2027/01/snapshot-1798799846807.json"
+    "path": "events/2027/01/snapshot-1798828283604.json"
   },
   "state_write_mode": "UNPROTECTED_SINGLE_WRITER_APPEND_ONLY",
   "ticker_coverage": 0,
