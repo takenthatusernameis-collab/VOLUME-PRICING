@@ -1,12 +1,12 @@
 # MEXC High-Low ATH/ATL Paper Research
 
-- Run (UTC): 2027-01-02T00:06:19.973756+00:00
-- Active cross-margin USDT perpetuals: 1073
-- Bootstrap remaining: 0
-- History coverage gate: True
+- Run (UTC): 2027-01-02T05:53:06.671000+00:00
+- Active cross-margin USDT perpetuals: not refreshed in snapshot mode
+- Bootstrap remaining: not refreshed in snapshot mode
+- History coverage gate: not checked in snapshot mode
 - State write mode: UNPROTECTED_SINGLE_WRITER_APPEND_ONLY
 - Paper simulation enabled: True
-- Decision: FLAT_NO_EXECUTABLE_PAIR
+- Decision: MONITORING_ONLY_NO_STRATEGY_DECISIONS
 
 ## Research long ranking — closest to ATH
 
@@ -17,37 +17,17 @@
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
-| ALPINE_USDT | 0.0310068705996158 | None |
-| BLUR_USDT | 0.02988506815818596 | None |
-| GALA_USDT | 0.02671551697001873 | None |
-| CLAUDIA_USDT | 0.025750854188758443 | None |
-| BEL_USDT | 0.01817887524088023 | None |
-| AXIS_USDT | 0.01741975769231389 | None |
-| OP_USDT | 0.015989855472709983 | None |
-| YGG_USDT | 0.014483928716737956 | None |
-| GTC_USDT | 0.013835681084287796 | None |
-| INJ_USDT | 0.013343481723469454 | None |
-| EDEN_USDT | 0.013264839709999384 | None |
-| TRB_USDT | 0.013145149988519796 | None |
-| MAGIC_USDT | 0.011416494871203947 | None |
-| SSV_USDT | 0.01038121027564599 | None |
-| LQTY_USDT | 0.009334353771216235 | None |
-| PEOPLE_USDT | 0.00796204101433333 | None |
-| ETHW_USDT | 0.007430576709462341 | None |
-| USTC_USDT | 0.006677912265427084 | None |
-| DYDX_USDT | 0.006530897441098312 | None |
-| API3_USDT | 0.006125593935726913 | None |
 
 ## Data completeness
 
-- Ticker coverage: 1073
+- Ticker coverage: 0
 - Missing latest daily bars: 0
-- All-time history verified: 84
-- All-time history unverified: 989
-- Observed missing daily timestamps: 2622
-- Missing provider listing timestamps: 0
+- All-time history verified: not refreshed
+- All-time history unverified: not refreshed
+- Observed missing daily timestamps: not refreshed
+- Missing provider listing timestamps: not refreshed
 - API failures: 0
-- Excluded/unranked records sampled: 1
+- Excluded/unranked records sampled: 0
 
 ## Portfolio accounting
 
